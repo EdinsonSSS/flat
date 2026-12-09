@@ -9,6 +9,8 @@ from datetime import date
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+ETAGI_UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+            "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
 TODAY = date.today().isoformat()
 
 MAX_PRICE_KEEP = 5_000_000   # храним объявления до этой цены (точные фильтры — на сайте)
@@ -38,8 +40,8 @@ def load_json(name, default):
 
 
 def save_json(name, obj):
-    json.dump(obj, open(os.path.join(DATA, name), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
+    json.dump(obj, open(os.path.join(DATA, name, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1))
 
 
 def parse_title(name):
@@ -116,44 +118,99 @@ def src_restate(pages=3):
     return out
 
 
-def src_etagi(pages=2):
-    """izh.etagi.com — HTML-парсинг каталога (best effort)."""
-    out, seen = [], set()
-    for page in range(1, pages + 1):
-        url = "https://izh.etagi.com/vtorichnoe/" + ("" if page == 1 else f"?page={page}")
+def src_etagi(pages=1):
+    """izh.etagi.com — каталог отдаёт JSON в var data/lists/flats.
+
+    Защита: десктопный UA — всегда 403 (JS-челлендж), мобильный UA пускает,
+    но выдерживает только одиночные запросы с нового IP (повторные → 403).
+    Поэтому берём одну страницу каталога (~30 офферов) за прогон.
+    """
+    html = http("https://izh.etagi.com/vtorichnoe/", {"User-Agent": ETAGI_UA})
+    return _etagi_parse(html)
+
+
+def _etagi_parse(html):
+    m = re.search(r"var data=(\{.*?\})\s*;?\s*</script>", html, re.S)
+    if not m:
+        return []
+    try:
+        flats = json.loads(m.group(1)).get("lists", {}).get("flats") or []
+    except Exception:
+        return []
+    out = []
+    for r in flats:
         try:
-            html = http(url)
-        except Exception:
-            break
-        for m in re.finditer(r'href="(/realty/offer/(\d+)/?)"[^>]*>([^<]{5,140})<', html):
-            href, uid, title = m.group(1), m.group(2), m.group(3).strip()
-            if uid in seen:
-                continue
-            seen.add(uid)
-            p = parse_title(title)
-            out.append({"id": f"etagi-{uid}", "source": "etagi",
-                        "url": "https://izh.etagi.com" + href,
-                        "title": title, "price": None, "is_new": False, **p})
-        time.sleep(1)
+            price = int(str(r.get("price") or "").strip() or 0)
+        except ValueError:
+            price = 0
+        if not price:
+            continue
+        rooms = r.get("rooms")
+        if r.get("studio"):
+            rooms = 0
+        meta = r.get("meta") or {}
+        street = meta.get("street")
+        house = r.get("house_num") or r.get("house_address_number")
+        floor, floors, area = r.get("floor"), r.get("floors"), r.get("square")
+        rooms_txt = ("квартира-студия" if rooms == 0
+                     else f"{rooms}-комн" if rooms else "квартира")
+        title = f"{rooms_txt} квартира, {street or ''}"
+        if house:
+            title += f", д. {house}"
+        if area:
+            title += f", {area} м²"
+        it = {"id": f"etagi-{r.get('object_id')}", "source": "etagi",
+              "url": f"https://izh.etagi.com/realty/offer/{r.get('object_id')}/",
+              "title": title.strip(', '), "price": price, "rooms": rooms,
+              "area": float(area) if area else None,
+              "floor": f"{floor}/{floors}" if floor and floors else None,
+              "street": street, "house": str(house) if house else None,
+              "is_new": bool(r.get("deadline_y") or meta.get("newcomplex"))}
+        if r.get("la") and r.get("lo"):
+            it["lat"], it["lon"] = float(r["la"]), float(r["lo"])
+        out.append(it)
     return out
 
 
 def src_mirkvartir(pages=2):
-    """mirkvartir.ru — best effort (из облака часто 403)."""
+    """mirkvartir.ru — из облака жёсткий блок HAProxy (403 на всех хостах,
+    проверено 2026-12-09). Оставлен для локальных прогонов run_local.py:
+    с домашнего IP сайт обычно доступен. Парсим JSON-LD, при его отсутствии —
+    пары price/url из встроенного JSON."""
     out = []
     base = "https://www.mirkvartir.ru/%D0%A3%D0%B4%D0%BC%D1%83%D1%80%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0/%D0%98%D0%B6%D0%B5%D0%B2%D1%81%D0%BA/"
     for page in range(1, pages + 1):
         url = base + ("" if page == 1 else f"?page={page}")
         try:
             html = http(url)
-        except Exception as e:
-            print("mirkvartir:", str(e)[:100])
+        except Exception:
+            if page == 1 and not out:
+                raise          # показать реальную ошибку в meta.json
             break
-        for m in re.finditer(r'"price"\s*:\s*(\d+)[^}]*?"url"\s*:\s*"(https://www\.mirkvartir\.ru/[^"]+)"', html):
-            out.append({"id": "mk-" + m.group(2)[-20:], "source": "mirkvartir",
-                        "url": m.group(2), "title": "", "price": int(m.group(1)),
-                        "rooms": None, "area": None, "floor": None,
-                        "street": None, "house": None, "is_new": False})
+        ld = re.findall(r'<script type="application/ld\+json">(.*?)</script>',
+                        html, re.S)
+        parsed = False
+        for block in ld:
+            try:
+                g = json.loads(block)
+            except Exception:
+                continue
+            g = g if isinstance(g, list) else [g]
+            for e in g:
+                off = (e.get("offers") or {}) if isinstance(e, dict) else {}
+                if off.get("price") and e.get("url"):
+                    p = parse_title(e.get("name", ""))
+                    out.append({"id": "mk-" + e["url"].rstrip("/").split("/")[-1][:20],
+                                "source": "mirkvartir", "url": e["url"].split("#")[0],
+                                "title": e.get("name", ""), "price": int(off["price"]),
+                                "is_new": False, **p})
+                    parsed = True
+        if not parsed:
+            for m in re.finditer(r'"price"\s*:\s*(\d+)[^}]*?"url"\s*:\s*"(https://www\.mirkvartir\.ru/[^"]+)"', html):
+                out.append({"id": "mk-" + m.group(2)[-20:], "source": "mirkvartir",
+                            "url": m.group(2), "title": "", "price": int(m.group(1)),
+                            "rooms": None, "area": None, "floor": None,
+                            "street": None, "house": None, "is_new": False})
         time.sleep(1)
     return out
 
@@ -195,7 +252,7 @@ def geocode(items):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sources", default="restate,etagi,mirkvartir")
+    ap.add_argument("--sources", default="restate,etagi")   # mirkvartir — только локально (403 из облака)
     ap.add_argument("--pages", type=int, default=3)
     args = ap.parse_args()
 
