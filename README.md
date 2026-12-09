@@ -5,10 +5,16 @@
 ## Как включить (однократно)
 
 1. **GitHub Pages**: Settings → Pages → Source: Deploy from a branch → Branch: `main` / root → Save.
-2. **Email-дайджест** (опционально): Settings → Secrets and variables → Actions → New repository secret:
-   - `RESEND_API_KEY` — ключ с [resend.com](https://resend.com) (бесплатно 100 писем/день);
-   - `EMAIL_TO` — твоя почта;
-   - `MAIL_FROM` — адрес отправителя (по умолчанию `onboarding@resend.dev`, писать может только на подтверждённый адрес аккаунта).
+2. **Email-дайджест** (опционально, работает в России — обычный SMTP, без API-ключей):
+   - Нужна почта на [Яндексе](https://mail.yandex.ru) или Mail.ru (можно завести новую специально для робота).
+   - Создай **пароль приложения** (обычный пароль не подойдёт!):
+     Яндекс — Настройки → Безопасность → Пароли приложений;
+     Mail.ru — Настройки аккаунта → Безопасность → Пароли для внешних приложений.
+   - Settings → Secrets and variables → Actions → New repository secret (3 шт.):
+     - `SMTP_USER` — адрес отправителя (например, `ivan@yandex.ru`);
+     - `SMTP_PASSWORD` — пароль приложения из шага выше;
+     - `EMAIL_TO` — твоя почта (получатель).
+   - Бесплатно; лимиты (Яндекс ~100 писем/сутки) с огромным запасом для 1 письма в день.
 3. Проверка: вкладка **Actions** → «Обновление данных» → Run workflow.
 
 ## Авито и Яндекс Недвижимость
@@ -30,7 +36,7 @@ data/history.json               # медианная цена ₽/м² по дн
 data/meta.json                  # статус источников
 data/central_streets.json       # список улиц «Центра» (редактируй при желании)
 scripts/scraper.py              # сбор + фильтры + геокод OSM (кэш data/geocode.json)
-scripts/notify.py               # Email-дайджест (Resend)
+scripts/notify.py               # Email-дайджест (SMTP: Яндекс/Mail.ru)
 scripts/run_local.py            # локальный запуск + push
 .github/workflows/update.yml    # ежедневный cron
 ```
