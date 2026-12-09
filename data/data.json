@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:23",
+ "updated": "2026-12-09T04:53",
  "items": [
   {
    "id": "restate-18235267219",
@@ -14,6 +14,10 @@
    "street": null,
    "house": null,
    "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 1900000
+    },
     {
      "d": "2026-12-09",
      "p": 1900000
@@ -39,6 +43,10 @@
     {
      "d": "2026-12-09",
      "p": 3099000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 3099000
     }
    ],
    "date_found": "2026-12-09",
@@ -61,6 +69,10 @@
     {
      "d": "2026-12-09",
      "p": 4449000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 4449000
     }
    ],
    "date_found": "2026-12-09",
@@ -80,6 +92,10 @@
    "street": "Пушкинская",
    "house": "226",
    "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4500000
+    },
     {
      "d": "2026-12-09",
      "p": 4500000
@@ -107,6 +123,10 @@
     {
      "d": "2026-12-09",
      "p": 4500000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 4500000
     }
    ],
    "date_found": "2026-12-09",
@@ -114,6 +134,30 @@
    "district": "Центр",
    "lat": 56.8553809,
    "lon": 53.2099405
+  },
+  {
+   "id": "restate-18235035007",
+   "source": "restate",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-190-18235035007/",
+   "title": "1-комн квартира, Пушкинская улица, 190, д. 190, 32 м², 4/4 эт.",
+   "price": 4500000,
+   "is_new": false,
+   "rooms": 1,
+   "area": 32.0,
+   "floor": "4/4",
+   "street": "Пушкинская",
+   "house": "190",
+   "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4500000
+    }
+   ],
+   "date_found": "2026-12-09",
+   "date_seen": "2026-12-09",
+   "district": "Центр",
+   "lat": 56.846671,
+   "lon": 53.2141455
   },
   {
    "id": "restate-115457432",
@@ -131,11 +175,127 @@
     {
      "d": "2026-12-09",
      "p": 4547000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 4547000
     }
    ],
    "date_found": "2026-12-09",
    "date_seen": "2026-12-09",
    "district": null
+  },
+  {
+   "id": "restate-115457409",
+   "source": "restate",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457409/",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 7/17 эт.",
+   "price": 4718000,
+   "is_new": false,
+   "rooms": 1,
+   "area": 30.0,
+   "floor": "7/17",
+   "street": null,
+   "house": null,
+   "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4718000
+    }
+   ],
+   "date_found": "2026-12-09",
+   "date_seen": "2026-12-09",
+   "district": null
+  },
+  {
+   "id": "restate-18235088504",
+   "source": "restate",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-bazarnaya-ploshhad-1-18235088504/",
+   "title": "1-комн квартира, Базарная площадь, 1, д. 1, 35 м², 2/25 эт.",
+   "price": 4750000,
+   "is_new": false,
+   "rooms": 1,
+   "area": 35.0,
+   "floor": "2/25",
+   "street": null,
+   "house": null,
+   "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4750000
+    }
+   ],
+   "date_found": "2026-12-09",
+   "date_seen": "2026-12-09",
+   "district": null
+  },
+  {
+   "id": "restate-115457281",
+   "source": "restate",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457281/",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 11/17 эт.",
+   "price": 4766000,
+   "is_new": false,
+   "rooms": 1,
+   "area": 30.0,
+   "floor": "11/17",
+   "street": null,
+   "house": null,
+   "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4766000
+    }
+   ],
+   "date_found": "2026-12-09",
+   "date_seen": "2026-12-09",
+   "district": null
+  },
+  {
+   "id": "restate-115457423",
+   "source": "restate",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457423/",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 15/17 эт.",
+   "price": 4890000,
+   "is_new": false,
+   "rooms": 1,
+   "area": 30.0,
+   "floor": "15/17",
+   "street": null,
+   "house": null,
+   "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4890000
+    }
+   ],
+   "date_found": "2026-12-09",
+   "date_seen": "2026-12-09",
+   "district": null
+  },
+  {
+   "id": "restate-18235035008",
+   "source": "restate",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pushkinskaya-ulica-232-18235035008/",
+   "title": "2-комн квартира, Пушкинская улица, 232, д. 232, 41 м², 3/5 эт.",
+   "price": 4900000,
+   "is_new": false,
+   "rooms": 2,
+   "area": 41.0,
+   "floor": "3/5",
+   "street": "Пушкинская",
+   "house": "232",
+   "price_history": [
+    {
+     "d": "2026-12-09",
+     "p": 4900000
+    }
+   ],
+   "date_found": "2026-12-09",
+   "date_seen": "2026-12-09",
+   "district": "Центр",
+   "lat": 56.8563552,
+   "lon": 53.2132953
   }
  ]
 }
