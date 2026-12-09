@@ -40,8 +40,8 @@ def load_json(name, default):
 
 
 def save_json(name, obj):
-    json.dump(obj, open(os.path.join(DATA, name, "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1))
+    json.dump(obj, open(os.path.join(DATA, name), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
 
 
 def parse_title(name):
