@@ -1,0 +1,32 @@
+name: Обновление данных
+on:
+  schedule:
+    - cron: '0 2 * * *'   # 02:00 UTC = 06:00 Ижевск
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Сбор данных
+        run: python scripts/scraper.py --pages 3
+      - name: Email-дайджест
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python scripts/notify.py
+      - name: Коммит данных
+        run: |
+          git config user.name "flat-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "данные: обновление $(date -u +%F) [skip ci]" && git push)
