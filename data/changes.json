@@ -1,42 +1,5 @@
 {
  "date": "2026-12-09",
- "new": [
-  {
-   "id": "restate-18235088504",
-   "title": "1-комн квартира, Базарная площадь, 1, д. 1, 35 м², 2/25 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-bazarnaya-ploshhad-1-18235088504/",
-   "price": 4750000
-  },
-  {
-   "id": "restate-18235035007",
-   "title": "1-комн квартира, Пушкинская улица, 190, д. 190, 32 м², 4/4 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-190-18235035007/",
-   "price": 4500000
-  },
-  {
-   "id": "restate-18235035008",
-   "title": "2-комн квартира, Пушкинская улица, 232, д. 232, 41 м², 3/5 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pushkinskaya-ulica-232-18235035008/",
-   "price": 4900000
-  },
-  {
-   "id": "restate-115457409",
-   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 7/17 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457409/",
-   "price": 4718000
-  },
-  {
-   "id": "restate-115457423",
-   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 15/17 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457423/",
-   "price": 4890000
-  },
-  {
-   "id": "restate-115457281",
-   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 11/17 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457281/",
-   "price": 4766000
-  }
- ],
+ "new": [],
  "price_drops": []
 }
