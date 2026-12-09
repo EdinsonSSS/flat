@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мониторинг цен квартир · Ижевск</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Квартиры Ижевска <span class="sub">до 2,5 млн · студии/1к · центр</span></h1>
+    <div id="updated" class="muted">загрузка…</div>
+  </div>
+  <nav>
+    <button id="tab-list" class="tab active">Список</button>
+    <button id="tab-map" class="tab">Карта</button>
+  </nav>
+</header>
+
+<section id="filters">
+  <label>Цена <input id="f-price-min" type="number" placeholder="от"> –
+    <input id="f-price-max" type="number" placeholder="до" value="2500000"></label>
+  <label>Площадь <input id="f-area-min" type="number" placeholder="от" step="1"> –
+    <input id="f-area-max" type="number" placeholder="до" step="1"> м²</label>
+  <label>Комнаты
+    <span class="chk"><input type="checkbox" id="r0" checked>студии</span>
+    <span class="chk"><input type="checkbox" id="r1" checked>1к</span>
+    <span class="chk"><input type="checkbox" id="r2" checked>2к</span></label>
+  <label>Зона
+    <select id="f-zone"><option value="all">все</option>
+      <option value="central">Центр (по улицам)</option></select></label>
+  <label>Тип
+    <select id="f-type"><option value="all">все</option>
+      <option value="old">вторичка</option>
+      <option value="new">новостройки</option></select></label>
+  <label>Улица <input id="f-street" type="text" placeholder="поиск по улице"></label>
+  <label>Сортировка
+    <select id="f-sort">
+      <option value="price-asc">цена ↑</option>
+      <option value="price-desc">цена ↓</option>
+      <option value="pm2-asc">₽/м² ↑</option>
+      <option value="pm2-desc">₽/м² ↓</option>
+      <option value="date-desc">новые сначала</option>
+    </select></label>
+  <label class="chk"><input type="checkbox" id="f-fav">только избранное</label>
+</section>
+
+<section id="stats" class="statsbar"></section>
+
+<section id="section-chart">
+  <h2>Динамика рынка</h2>
+  <div class="chart-wrap"><canvas id="chart"></canvas></div>
+</section>
+
+<section id="view-list"><div id="list"></div></section>
+
+<section id="view-map" hidden>
+  <div id="map"></div>
+  <p class="muted">На карте только объявления с геолокацией (геокодер OSM, координаты приблизительные).</p>
+</section>
+
+<section id="sources">
+  <h2>Статус источников</h2>
+  <table id="src-table"></table>
+  <p class="muted">Обновление — ежедневно около 06:00 (Ижевск). Авито и Яндекс Недвижимость собираются локальным скриптом: <code>python scripts/run_local.py --push</code></p>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
