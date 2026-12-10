@@ -1,0 +1,547 @@
+{
+ "source": "domclick",
+ "savedAt": "2026-12-10T05:56:22.678609+00:00",
+ "url": "https://izhevsk.domclick.ru/search?deal_type=sale&category=living&offer_type=flat",
+ "collected": 20,
+ "totalInSearch": 21,
+ "entities": [
+  {
+   "id": 2082828836,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082828836",
+   "price": 2100000,
+   "squarePrice": 77777,
+   "publishedDate": "2026-12-09T04:42:58.796503+00:00",
+   "updatedDate": "2026-12-09T04:42:58.816707+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Малиновая Гора м-н, переулок Джамбула, 9"
+   },
+   "objectInfo": {
+    "area": 27,
+    "rooms": 1,
+    "floor": 1
+   },
+   "house": {
+    "floors": 3,
+    "buildYear": 2010
+   },
+   "location": {
+    "lat": 56.840731,
+    "lon": 53.10627
+   }
+  },
+  {
+   "id": 2082741047,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082741047",
+   "price": 1800000,
+   "squarePrice": 84905,
+   "publishedDate": "2026-12-04T16:26:34+00:00",
+   "updatedDate": "2026-12-04T16:26:34.726139+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.3,
+   "address": {
+    "displayName": "Ижевск, Владимирский м-н, Бережковая улица, 9"
+   },
+   "objectInfo": {
+    "area": 21.2,
+    "rooms": 0,
+    "floor": 1
+   },
+   "house": {
+    "floors": 2,
+    "buildYear": 2006
+   },
+   "location": {
+    "lat": 56.92493,
+    "lon": 53.249102
+   }
+  },
+  {
+   "id": 2082729255,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082729255",
+   "price": 1850000,
+   "squarePrice": 97368,
+   "publishedDate": "2026-12-04T11:36:02.832059+00:00",
+   "updatedDate": "2026-12-10T05:30:07.062198+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Железнодорожный вокзал м-н, улица Гагарина, 32"
+   },
+   "objectInfo": {
+    "area": 19,
+    "rooms": 0,
+    "floor": 2
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1985
+   },
+   "location": {
+    "lat": 56.794685,
+    "lon": 53.185231
+   }
+  },
+  {
+   "id": 2082726884,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082726884",
+   "price": 2299999,
+   "squarePrice": 114999,
+   "publishedDate": "2026-12-04T10:43:23.656941+00:00",
+   "updatedDate": "2026-12-04T14:00:50.528853+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Буммаш м-н, Буммашевская улица, 4"
+   },
+   "objectInfo": {
+    "area": 20,
+    "rooms": 0,
+    "floor": 3
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1967
+   },
+   "location": {
+    "lat": 56.875206,
+    "lon": 53.243735
+   }
+  },
+  {
+   "id": 2082713513,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082713513",
+   "price": 2100000,
+   "squarePrice": 116666,
+   "publishedDate": "2026-12-03T17:11:00.661215+00:00",
+   "updatedDate": "2026-12-03T17:11:00.684614+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.2,
+   "address": {
+    "displayName": "Ижевск, 14-й Северный м-н, Майская улица, 21"
+   },
+   "objectInfo": {
+    "area": 18,
+    "rooms": 0,
+    "floor": 7
+   },
+   "house": {
+    "floors": 9,
+    "buildYear": 1974
+   },
+   "location": {
+    "lat": 56.87029,
+    "lon": 53.219181
+   }
+  },
+  {
+   "id": 2082634368,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082634368",
+   "price": 2180000,
+   "squarePrice": 68125,
+   "publishedDate": "2026-12-01T12:32:27.946091+00:00",
+   "updatedDate": "2026-12-02T20:48:16.329681+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Татарбазар м-н, Короткая улица, 85а"
+   },
+   "objectInfo": {
+    "area": 32,
+    "rooms": 1,
+    "floor": 2
+   },
+   "house": {
+    "floors": 2,
+    "buildYear": 1961
+   },
+   "location": {
+    "lat": 56.808161,
+    "lon": 53.176609
+   }
+  },
+  {
+   "id": 2082551585,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082551585",
+   "price": 2300000,
+   "squarePrice": 45908,
+   "publishedDate": "2026-11-27T19:36:34.201807+00:00",
+   "updatedDate": "2026-11-27T19:36:34.227849+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Интернациональный переулок, 9"
+   },
+   "objectInfo": {
+    "area": 50.1,
+    "rooms": 3,
+    "floor": 1
+   },
+   "house": {
+    "floors": 2,
+    "buildYear": 1917
+   },
+   "location": {
+    "lat": 56.84033,
+    "lon": 53.197123
+   }
+  },
+  {
+   "id": 2082335118,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082335118",
+   "price": 2100000,
+   "squarePrice": 60000,
+   "publishedDate": "2026-11-19T11:45:53.029395+00:00",
+   "updatedDate": "2026-11-19T11:45:53.057436+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.6,
+   "address": {
+    "displayName": "Ижевск, улица Орджоникидзе, 10"
+   },
+   "objectInfo": {
+    "area": 35,
+    "rooms": 2,
+    "floor": 3
+   },
+   "house": {
+    "floors": 9,
+    "buildYear": 1977
+   },
+   "location": {
+    "lat": 56.834478,
+    "lon": 53.254032
+   }
+  },
+  {
+   "id": 2082274647,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082274647",
+   "price": 1800000,
+   "squarePrice": 52941,
+   "publishedDate": "2026-11-17T12:23:41.764553+00:00",
+   "updatedDate": "2026-12-07T09:44:06.101486+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.5,
+   "address": {
+    "displayName": "Ижевск, Воткинское шоссе, 57Б"
+   },
+   "objectInfo": {
+    "area": 34,
+    "rooms": 1,
+    "floor": 3
+   },
+   "house": {
+    "floors": 9,
+    "buildYear": 1980
+   },
+   "location": {
+    "lat": 56.903853,
+    "lon": 53.257517
+   }
+  },
+  {
+   "id": 2082273416,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082273416",
+   "price": 2100000,
+   "squarePrice": 113513,
+   "publishedDate": "2026-11-17T11:47:20+00:00",
+   "updatedDate": "2026-11-22T09:18:00.235401+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.2,
+   "address": {
+    "displayName": "Ижевск, Ворошилова м-н, улица Ворошилова, 1"
+   },
+   "objectInfo": {
+    "area": 18.5,
+    "rooms": 0,
+    "floor": 3
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1970
+   },
+   "location": {
+    "lat": 56.878276,
+    "lon": 53.261393
+   }
+  },
+  {
+   "id": 2082221134,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2082221134",
+   "price": 1900000,
+   "squarePrice": 82608,
+   "publishedDate": "2026-11-15T15:41:33+00:00",
+   "updatedDate": "2026-12-09T14:21:12.433646+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, переулок Щедрина, 16"
+   },
+   "objectInfo": {
+    "area": 23,
+    "rooms": 0,
+    "floor": 2
+   },
+   "house": {
+    "floors": 2
+   },
+   "location": {
+    "lat": 56.822659,
+    "lon": 53.21972
+   }
+  },
+  {
+   "id": 2081938449,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2081938449",
+   "price": 1600000,
+   "squarePrice": 54794,
+   "publishedDate": "2026-11-04T06:38:42.575267+00:00",
+   "updatedDate": "2026-12-04T07:40:55.789860+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.9,
+   "address": {
+    "displayName": "Ижевск, Татарбазар м-н, улица Сталеваров, 20"
+   },
+   "objectInfo": {
+    "area": 29.2,
+    "rooms": 1,
+    "floor": 2
+   },
+   "house": {
+    "floors": 3,
+    "buildYear": 2014
+   },
+   "location": {
+    "lat": 56.802852,
+    "lon": 53.16036
+   }
+  },
+  {
+   "id": 2081649508,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2081649508",
+   "price": 1050000,
+   "squarePrice": 46875,
+   "publishedDate": "2026-10-23T09:56:32.077780+00:00",
+   "updatedDate": "2026-11-27T16:50:08.005496+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.9,
+   "address": {
+    "displayName": "Ижевск, Машиностроитель м-н, улица Городок Машиностроителей, 78а"
+   },
+   "objectInfo": {
+    "area": 22.4,
+    "rooms": 1,
+    "floor": 1
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1971
+   },
+   "location": {
+    "lat": 56.837551,
+    "lon": 53.108082
+   }
+  },
+  {
+   "id": 2081436234,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2081436234",
+   "price": 2300000,
+   "squarePrice": 97457,
+   "publishedDate": "2026-10-16T06:32:41+00:00",
+   "updatedDate": "2026-11-16T15:08:17.288227+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Буммаш м-н, Буммашевская улица, 4"
+   },
+   "objectInfo": {
+    "area": 23.6,
+    "rooms": 2,
+    "floor": 1
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1967
+   },
+   "location": {
+    "lat": 56.875206,
+    "lon": 53.243735
+   }
+  },
+  {
+   "id": 2081335460,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2081335460",
+   "price": 2300000,
+   "squarePrice": 63888,
+   "publishedDate": "2026-10-13T05:06:19.144882+00:00",
+   "updatedDate": "2026-11-30T16:08:27.635156+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Буммаш м-н, улица 9 Января, 247а"
+   },
+   "objectInfo": {
+    "area": 36,
+    "rooms": 2,
+    "floor": 6
+   },
+   "house": {
+    "floors": 9,
+    "buildYear": 1975
+   },
+   "location": {
+    "lat": 56.880512,
+    "lon": 53.251202
+   }
+  },
+  {
+   "id": 2081118169,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2081118169",
+   "price": 2300000,
+   "squarePrice": 59125,
+   "publishedDate": "2026-10-05T08:12:50.003451+00:00",
+   "updatedDate": "2026-12-07T09:44:04.851231+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Татарбазар м-н, Короткая улица, 120а"
+   },
+   "objectInfo": {
+    "area": 38.9,
+    "rooms": 2,
+    "floor": 1
+   },
+   "house": {
+    "floors": 2,
+    "buildYear": 1961
+   },
+   "location": {
+    "lat": 56.807011,
+    "lon": 53.174217
+   }
+  },
+  {
+   "id": 2080531253,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2080531253",
+   "price": 1820000,
+   "squarePrice": 34932,
+   "publishedDate": "2026-09-18T07:55:01.283499+00:00",
+   "updatedDate": "2026-12-07T18:59:13.344336+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, Культбаза, Восточный посёлок, Уржумская улица, 27"
+   },
+   "objectInfo": {
+    "area": 52.1,
+    "rooms": 1,
+    "floor": 1
+   },
+   "house": {
+    "floors": 3,
+    "buildYear": 2013
+   },
+   "location": {
+    "lat": 56.862621,
+    "lon": 53.250758
+   }
+  },
+  {
+   "id": 2077749751,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2077749751",
+   "price": 800000,
+   "squarePrice": 40000,
+   "publishedDate": "2026-06-19T09:39:18.792056+00:00",
+   "updatedDate": "2026-11-23T17:38:48.146394+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.6,
+   "address": {
+    "displayName": "Ижевск, Татарбазар м-н, улица Чкалова, 11"
+   },
+   "objectInfo": {
+    "area": 20,
+    "rooms": 0,
+    "floor": 2
+   },
+   "house": {
+    "floors": 2
+   },
+   "location": {
+    "lat": 56.805813,
+    "lon": 53.183077
+   }
+  },
+  {
+   "id": 2071930094,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2071930094",
+   "price": 1650000,
+   "squarePrice": 75000,
+   "publishedDate": "2025-11-25T09:28:46.161229+00:00",
+   "updatedDate": "2026-11-30T07:51:33.797654+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0.6,
+   "address": {
+    "displayName": "Ижевск, Машиностроитель м-н, улица Городок Машиностроителей, 78а"
+   },
+   "objectInfo": {
+    "area": 22,
+    "rooms": 2,
+    "floor": 5
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1971
+   },
+   "location": {
+    "lat": 56.837551,
+    "lon": 53.108082
+   }
+  },
+  {
+   "id": 2071476895,
+   "path": "https://izhevsk.domclick.ru/card/sale__flat__2071476895",
+   "price": 1600000,
+   "squarePrice": 69565,
+   "publishedDate": "2025-11-10T19:31:14.603515+00:00",
+   "updatedDate": "2026-12-09T07:23:23.477404+00:00",
+   "isSold": false,
+   "hasDiscount": true,
+   "discountValue": 0,
+   "address": {
+    "displayName": "Ижевск, улица Холмогорова, 11в"
+   },
+   "objectInfo": {
+    "area": 23,
+    "rooms": 0,
+    "floor": 2
+   },
+   "house": {
+    "floors": 5,
+    "buildYear": 1987
+   },
+   "location": {
+    "lat": 56.876008,
+    "lon": 53.209367
+   }
+  }
+ ]
+}
