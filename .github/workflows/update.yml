@@ -18,6 +18,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Сбор данных
         run: python scripts/scraper.py --pages 3
+      - name: Слияние ручных выгрузок (схема Б)
+        run: python scripts/merge_inbox.py
       - name: Email-дайджест
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
