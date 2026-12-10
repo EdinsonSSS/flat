@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Букмарклеты · выгрузка Яндекс и Домклик</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#6b7684;--accent:#0b62d6;--accent2:#21a038;--border:#dde3ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;margin:10px 0 6px}
+h2{font-size:17px;margin:26px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:14px 0}
+.btn{display:inline-block;color:#fff;border-radius:10px;padding:10px 18px;font-size:15px;font-weight:600;text-decoration:none;cursor:grab;user-select:none}
+.btn:active{cursor:grabbing}
+.ya{background:var(--accent)}
+.dc{background:var(--accent2)}
+.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent);cursor:pointer}
+ol{margin:8px 0;padding-left:22px}
+ol li{margin:6px 0}
+code{background:#eef1f5;padding:1px 6px;border-radius:5px;font-size:13px;word-break:break-all}
+pre{background:#0f1720;color:#d8e2ee;border-radius:10px;padding:12px;overflow-x:auto;font-size:11px;line-height:1.45;white-space:pre-wrap;word-break:break-all}
+.note{color:var(--muted);font-size:13px}
+.ok{color:#1a7f37;font-weight:600}
+@media(max-width:560px){h1{font-size:19px}.btn{display:block;text-align:center;margin:6px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Букмарклеты «выгрузка»</h1>
+  <p class="sub">Две закладки в браузере — Яндекс Недвижимость и Домклик. Кликнул на странице выдачи — скачался файл с объявлениями всей выборки; загрузи его в репозиторий, и сайт мониторинга обновится. Работает с живой сессией: капчу браузер уже прошёл, букмарклет дочитывает данные той же страницей, что и Ctrl+S. Дубли между площадками (одна квартира и там, и там) на сайте склеиваются автоматически.</p>
+
+  <div class="card">
+    <h2>Установка (однократно)</h2>
+    <p>Перетащи кнопку на панель закладок браузера (Ctrl+Shift+B, если панель скрыта) — или создай закладку вручную и вставь код из блока ниже в поле адреса.</p>
+    <p><a id="bmY" class="btn ya" href="#" onclick="return false">▶ Яндекс·выгрузка</a>
+       <a id="bmD" class="btn dc" href="#" onclick="return false">▶ Домклик·выгрузка</a></p>
+    <p><button id="copyY" class="btn ghost" type="button">Скопировать код Яндекса</button>
+       <button id="copyD" class="btn ghost" type="button">Скопировать код Домклик</button>
+       <span id="copied" class="ok" hidden>скопировано ✔</span></p>
+  </div>
+
+  <div class="card">
+    <h2>Как пользоваться</h2>
+    <ol>
+      <li>Открой выдачу (realty.yandex.ru или domclick.ru — поиск квартир, лучше с <b>первой страницы</b>).</li>
+      <li>Кликни соответствующую закладку: скачается <code>yandex-ГГГГ-ММ-ДД.json</code> или <code>domclick-ГГГГ-ММ-ДД.json</code> со всеми страницами выборки. Если собрано не всё — нажми ещё раз с первой страницы.</li>
+      <li><b>Обязательно:</b> загрузи файл в репозиторий (Add file → Upload files — можно прямо в корень; или в папку <code>data/inbox/</code>). Пока файл не в репо — на сайте ничего не появится.</li>
+      <li>Вкладка Actions → «Обновление данных» → Run workflow. Через минуту-две сайт обновлён. Потом достаточно просто загружать файлы — в 06:00 (Ижевск) workflow отработает сам.</li>
+    </ol>
+    <p class="note">Объявление живёт в базе 14 дней с даты последней выгрузки — запускай букмарклеты хотя бы раз в неделю. Фильтры выборки = твои объявления (цена/комнаты/район). Если выскочит капча — реши её на странице, потом нажми закладку ещё раз.</p>
+  </div>
+
+  <div class="card">
+    <h2>Запасной путь (если букмарклет сломался)</h2>
+    <ol>
+      <li>На странице выдачи: Ctrl+S → «Веб-страница полностью». Обойди все страницы выборки.</li>
+      <li>Локально:
+        <code>python scripts/extract_saved_yandex.py "файл.html" --out data/inbox/yandex-ГГГГ-ММ-ДД.json</code><br>
+        <code>python scripts/extract_saved_domclick.py "файл.html" --out data/inbox/domclick-ГГГГ-ММ-ДД.json</code></li>
+      <li>Полученные <code>.json</code> — так же в репозиторий.</li>
+    </ol>
+  </div>
+
+  <h2>Код закладки Яндекса</h2>
+  <pre id="codeY"></pre>
+  <h2>Код закладки Домклик</h2>
+  <pre id="codeD"></pre>
+</div>
+
+<script>
+'use strict';
+const CODE_Y = `(async()=>{try{const K=['offerId','url','price','roomsTotal','roomsTotalKey','area','floorsOffered','floorsTotal','flatType','newBuilding','creationDate','updateDate'];const pt=t=>{const d=new DOMParser().parseFromString(t,'text/html');const s=d.getElementById('initial_state_script');if(!s)throw new Error('Сервер отдал страницу без данных (капча? реши её в браузере и повтори)');const x=s.textContent,a=x.indexOf('{'),b=x.lastIndexOf('}')+1;if(a<0||b<=a)throw new Error('INITIAL_STATE не найден');return JSON.parse(x.slice(a,b))};const sp=e=>{const o={};K.forEach(k=>{if(k in e)o[k]=e[k]});o.location={address:((e.location||{}).address)||''};return o};const map={};const add=a=>(a||[]).forEach(e=>{if(e&&e.offerId)map[e.offerId]=sp(e)});const u1=new URL(location.href);const st=pt(await (await fetch(u1.toString(),{credentials:'same-origin'})).text());const so=(st.search&&st.search.offers)||{};const total=(so.pager||{}).totalPages||1,ti=(so.pager||{}).totalItems||0;add(so.entities);const base=new URL(u1.toString());for(let p=1;p<=total;p++){base.searchParams.set('p',p);const r=await fetch(base.toString(),{credentials:'same-origin'});add(((pt(await r.text()).search||{}).offers||{}).entities);await new Promise(z=>setTimeout(z,700))}const n=Object.keys(map).length;if(!n)throw new Error('Объявлений не найдено — открой страницу со списком объявлений');const ds=new Date().toISOString().slice(0,10);const dump={source:'yandex',savedAt:new Date().toISOString(),url:'https://realty.yandex.ru/izhevsk/kupit/kvartira/',entities:Object.values(map)};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(dump)],{type:'application/json'}));a.download='yandex-'+ds+'.json';document.body.appendChild(a);a.click();a.remove();alert(n<ti?('Собрано '+n+' из '+ti+' — открой ПЕРВУЮ страницу выдачи (адрес без «p=»), нажми закладку ещё раз и загрузи в репо оба файла'):'Готово: '+n+' объявлений. Файл yandex-'+ds+'.json загрузи в репо: Add file → Upload files (корень или data/inbox/), затем Actions → Run workflow')}catch(e){alert('Букмарклет: '+e.message)}})();`;
+
+const CODE_D = `const K=['id','path','price','squarePrice','publishedDate','updatedDate','isSold','hasDiscount','discountValue'];const pt=t=>{const M='window.__SSR_STATE__=';let i=-1,out=null;for(;;){i=t.indexOf(M,i+1);if(i<0)break;const s=t.slice(i+M.length);let d=0,q=false,esc=false,end=-1;for(let k=0;k<s.length;k++){const c=s[k];if(q){if(esc)esc=false;else if(c==='\\\\')esc=true;else if(c==='"')q=false;continue}if(c==='"')q=true;else if(c==='{')d++;else if(c==='}'&&!--d){end=k+1;break}}if(end<0)continue;try{out=JSON.parse(s.slice(0,end).replace(/([:\\[,]\\s*)undefined\\b/g,'$1null'));break}catch(e){}}if(!out)throw new Error('Состояние Домклик не найдено — открой страницу выдачи Домклик');return out};const sp=e=>{const o={};K.forEach(k=>{if(k in e)o[k]=e[k]});const a=(e.address||{}).displayName;if(a)o.address={displayName:a};const oi=e.objectInfo||{};const q={};['area','rooms','floor'].forEach(k=>{if(k in oi)q[k]=oi[k]});if(Object.keys(q).length)o.objectInfo=q;const h=e.house||{};const w={};['floors','buildYear'].forEach(k=>{if(k in h)w[k]=h[k]});if(Object.keys(w).length)o.house=w;const l=e.location||{};if(l.lat)o.location={lat:l.lat,lon:l.lon};return o};(async()=>{try{const map={};const add=st=>{const s=st.search||{};const p=(s.pages||{})['0']||{};const ent=p.entities||{};(p.ids||[]).forEach(id=>{const e=ent[id];if(e&&e.id!=null)map[e.id]=sp(e)});return s};const u=new URL(location.href);const s=add(pt(await (await fetch(u.toString(),{credentials:'same-origin'})).text()));const total=s.paginationTotal||Object.keys(map).length;const lim=(s.pagination||{}).limit||20;let off=(s.pagination||{}).offset||0;for(let g=0;Object.keys(map).length<total&&g<12;g++){off+=lim;u.searchParams.set('offset',off);const s2=add(pt(await (await fetch(u.toString(),{credentials:'same-origin'})).text()));if(!((((s2.pages||{})['0'])||{}).ids||[]).length)break;await new Promise(z=>setTimeout(z,700))}const n=Object.keys(map).length;if(!n)throw new Error('Объявлений не найдено — открой страницу выдачи Домклик (поиск квартир)');const ds=new Date().toISOString().slice(0,10);const dump={source:'domclick',savedAt:new Date().toISOString(),url:'https://izhevsk.domclick.ru/search?deal_type=sale&category=living&offer_type=flat',entities:Object.values(map)};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(dump)],{type:'application/json'}));a.download='domclick-'+ds+'.json';document.body.appendChild(a);a.click();a.remove();alert(n<total?('Собрано '+n+' из '+total+' — нажми закладку ещё раз с первой страницы выдачи'):'Готово: '+n+' объявлений. Файл domclick-'+ds+'.json загрузи в репо: Add file → Upload files, затем Actions → Run workflow')}catch(e){alert('Букмарклет Домклик: '+e.message)}})();`;
+
+document.getElementById('bmY').href = 'javascript:' + encodeURIComponent(CODE_Y);
+document.getElementById('bmD').href = 'javascript:' + encodeURIComponent(CODE_D);
+document.getElementById('codeY').textContent = 'javascript:' + CODE_Y;
+document.getElementById('codeD').textContent = 'javascript:' + CODE_D;
+function bindCopy(id, code) {
+  document.getElementById(id).onclick = async () => {
+    try {
+      await navigator.clipboard.writeText('javascript:' + code);
+      const c = document.getElementById('copied');
+      c.hidden = false;
+      setTimeout(() => { c.hidden = true; }, 2000);
+    } catch (e) {
+      alert('Не удалось скопировать автоматически — выдели код ниже вручную');
+    }
+  };
+}
+bindCopy('copyY', CODE_Y);
+bindCopy('copyD', CODE_D);
+</script>
+</body>
+</html>
