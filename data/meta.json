@@ -20,6 +20,13 @@
    "at": "2026-12-09",
    "sec": 25.3,
    "err": null
+  },
+  "yandex": {
+   "ok": true,
+   "count": 39,
+   "at": "2026-12-10",
+   "sec": null,
+   "err": null
   }
  },
  "last_run": "2026-12-10T05:28"

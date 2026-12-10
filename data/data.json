@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:28",
+ "updated": "2026-12-10T05:31",
  "items": [
   {
    "id": "etagi-4702567",
@@ -70,6 +70,522 @@
    "district": null
   },
   {
+   "id": "yandex-2937853020182124018",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/2937853020182124018",
+   "title": "студия, улица Чкалова, д. 11, 20 м²",
+   "price": 800000,
+   "rooms": 0,
+   "area": 20.0,
+   "floor": "2/2",
+   "street": "улица Чкалова",
+   "house": "11",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 800000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8057912,
+   "lon": 53.1831762
+  },
+  {
+   "id": "yandex-3478640803881953612",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640803881953612",
+   "title": "1-комн квартира, Революционная улица, д. 23, 26.2 м²",
+   "price": 950000,
+   "rooms": 1,
+   "area": 26.2,
+   "floor": "2/2",
+   "street": "Революционная улица",
+   "house": "23",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 750000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 950000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8272099,
+   "lon": 53.2226695
+  },
+  {
+   "id": "yandex-3478640777176529438",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640777176529438",
+   "title": "студия, улица Азина, д. 178, 26 м²",
+   "price": 1149000,
+   "rooms": 0,
+   "area": 26.0,
+   "floor": "2/3",
+   "street": "улица Азина",
+   "house": "178",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1149000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8126707,
+   "lon": 53.174635
+  },
+  {
+   "id": "yandex-112214442265793555",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/112214442265793555",
+   "title": "студия, Пионерская улица, д. 25, 22 м²",
+   "price": 1150000,
+   "rooms": 0,
+   "area": 22.0,
+   "floor": "2/3",
+   "street": "Пионерская улица",
+   "house": "25",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 800000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1150000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8297664,
+   "lon": 53.2278023
+  },
+  {
+   "id": "yandex-3669695589786215238",
+   "source": "yandex",
+   "url": "https://2bishop.ru/praprt/18013_4/134988459_18013_18/",
+   "title": "1-комн квартира, Кирзаводская улица, д. 10, 28.9 м²",
+   "price": 1300000,
+   "rooms": 1,
+   "area": 28.9,
+   "floor": "2/2",
+   "street": "Кирзаводская улица",
+   "house": "10",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1400000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1300000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8250511,
+   "lon": 53.1637952
+  },
+  {
+   "id": "yandex-4652680752841786625",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/4652680752841786625",
+   "title": "студия, проезд Смирнова, д. 9, 23.7 м²",
+   "price": 1300000,
+   "rooms": 0,
+   "area": 23.7,
+   "floor": "1/1",
+   "street": "проезд Смирнова",
+   "house": "9",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1450000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1300000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": "Центр",
+   "lat": 56.8509405,
+   "lon": 53.2627207
+  },
+  {
+   "id": "yandex-3669695589786215075",
+   "source": "yandex",
+   "url": "https://2bishop.ru/praprt/18013_13/134988401_18013_18/",
+   "title": "студия, улица Оружейника Драгунова, д. 62, 16.7 м²",
+   "price": 1320000,
+   "rooms": 0,
+   "area": 16.7,
+   "floor": "4/9",
+   "street": "улица Оружейника Драгунова",
+   "house": "62",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1400000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1320000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8271479,
+   "lon": 53.1442835
+  },
+  {
+   "id": "yandex-4434920344050773100",
+   "source": "yandex",
+   "url": "https://2bishop.ru/praprt/18014_32/537565_18014_18/",
+   "title": "1-комн квартира, улица Сарапульский тракт, 7км, д. 12, 19 м²",
+   "price": 1350000,
+   "rooms": 1,
+   "area": 19.0,
+   "floor": "1/2",
+   "street": "улица Сарапульский тракт, 7км",
+   "house": "12",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1400000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1350000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null
+  },
+  {
+   "id": "yandex-6941260715609075605",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/6941260715609075605",
+   "title": "студия, Воткинское шоссе, д. 14, 16.4 м²",
+   "price": 1399000,
+   "rooms": 0,
+   "area": 16.4,
+   "floor": "3/5",
+   "street": "Воткинское шоссе",
+   "house": "14",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1399000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.883173,
+   "lon": 53.2302122
+  },
+  {
+   "id": "yandex-3478640805456499222",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640805456499222",
+   "title": "1-комн квартира, Калининградская улица, д. 74, 21.3 м²",
+   "price": 1450000,
+   "rooms": 1,
+   "area": 21.3,
+   "floor": "1/2",
+   "street": "Калининградская улица",
+   "house": "74",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1450000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.7929218,
+   "lon": 53.1519735
+  },
+  {
+   "id": "yandex-4434920344050773067",
+   "source": "yandex",
+   "url": "https://2bishop.ru/praprt/18014_4/537553_18014_18/",
+   "title": "1-комн квартира, Граховская улица, д. 4, 40.8 м²",
+   "price": 1450000,
+   "rooms": 1,
+   "area": 40.8,
+   "floor": "1/1",
+   "street": "Граховская улица",
+   "house": "4",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1390000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1450000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.9609975,
+   "lon": 53.1647501
+  },
+  {
+   "id": "yandex-3478640806435254719",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640806435254719",
+   "title": "студия, улица Орджоникидзе, д. 27Б, 16.5 м²",
+   "price": 1499000,
+   "rooms": 0,
+   "area": 16.5,
+   "floor": "1/5",
+   "street": "улица Орджоникидзе",
+   "house": "27Б",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1499000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8385206,
+   "lon": 53.2467135
+  },
+  {
+   "id": "yandex-3478640803738690643",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640803738690643",
+   "title": "студия, улица Пугачёва, д. 22, 17 м²",
+   "price": 1500000,
+   "rooms": 0,
+   "area": 17.0,
+   "floor": "3/3",
+   "street": "улица Пугачёва",
+   "house": "22",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1500000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8232233,
+   "lon": 53.2095544
+  },
+  {
+   "id": "yandex-5134966788373031168",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5134966788373031168",
+   "title": "2-комн квартира, улица Городок Машиностроителей, д. 38, 31.7 м²",
+   "price": 1550000,
+   "rooms": 2,
+   "area": 31.7,
+   "floor": "2/2",
+   "street": "улица Городок Машиностроителей",
+   "house": "38",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1550000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null
+  },
+  {
+   "id": "yandex-562897330533879297",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/562897330533879297",
+   "title": "1-комн квартира, Бережковая улица, д. 9, 21 м²",
+   "price": 1550000,
+   "rooms": 1,
+   "area": 21.0,
+   "floor": "2/2",
+   "street": "Бережковая улица",
+   "house": "9",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1500000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1550000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.924934,
+   "lon": 53.2491972
+  },
+  {
+   "id": "yandex-3478640807490153103",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640807490153103",
+   "title": "1-комн квартира, улица Сталеваров, д. 20, 29.2 м²",
+   "price": 1600000,
+   "rooms": 1,
+   "area": 29.2,
+   "floor": "2/3",
+   "street": "улица Сталеваров",
+   "house": "20",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1650000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1600000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8028589,
+   "lon": 53.1603201
+  },
+  {
+   "id": "yandex-3478640750486735207",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640750486735207",
+   "title": "студия, улица Холмогорова, д. 11В, 23 м²",
+   "price": 1600000,
+   "rooms": 0,
+   "area": 23.0,
+   "floor": "2/5",
+   "street": "улица Холмогорова",
+   "house": "11В",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1600000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": "Центр",
+   "lat": 56.8760228,
+   "lon": 53.2093939
+  },
+  {
+   "id": "yandex-3478640804687261042",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640804687261042",
+   "title": "1-комн квартира, Буммашевская улица, д. 4А, 17.2 м²",
+   "price": 1790000,
+   "rooms": 1,
+   "area": 17.2,
+   "floor": "4/5",
+   "street": "Буммашевская улица",
+   "house": "4А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1800000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1790000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8745972,
+   "lon": 53.239732
+  },
+  {
+   "id": "yandex-5246545955221811280",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5246545955221811280",
+   "title": "1-комн квартира, Воткинское шоссе, д. 57Б, 34 м²",
+   "price": 1800000,
+   "rooms": 1,
+   "area": 34.0,
+   "floor": "3/9",
+   "street": "Воткинское шоссе",
+   "house": "57Б",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1800000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.9034725,
+   "lon": 53.2574203
+  },
+  {
+   "id": "yandex-5458469841591716402",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5458469841591716402",
+   "title": "1-комн квартира, Уржумская улица, д. 27, 52.1 м²",
+   "price": 1820000,
+   "rooms": 1,
+   "area": 52.1,
+   "floor": "1/3",
+   "street": "Уржумская улица",
+   "house": "27",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1820000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8625871,
+   "lon": 53.2506632
+  },
+  {
    "id": "restate-18235267219",
    "source": "restate",
    "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ul-gorodok-stroiteley-59a-18235267219/",
@@ -118,6 +634,484 @@
    "date_found": "2026-12-09",
    "date_seen": "2026-12-10",
    "district": null
+  },
+  {
+   "id": "yandex-7654337326221705021",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/7654337326221705021",
+   "title": "студия, Буммашевская улица, д. 16, 18 м²",
+   "price": 1900000,
+   "rooms": 0,
+   "area": 18.0,
+   "floor": "2/5",
+   "street": "Буммашевская улица",
+   "house": "16",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1900000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8749764,
+   "lon": 53.2412555
+  },
+  {
+   "id": "yandex-2937852969508765907",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/2937852969508765907",
+   "title": "студия, улица имени Репина, д. 19А, 17.3 м²",
+   "price": 1900000,
+   "rooms": 0,
+   "area": 17.3,
+   "floor": "3/5",
+   "street": "улица имени Репина",
+   "house": "19А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1999999
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1900000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null
+  },
+  {
+   "id": "yandex-5458469837128344180",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5458469837128344180",
+   "title": "1-комн квартира, Ижевск, жилой район Строитель, микрорайон Городок Строителей, д. 59А, 17.5 м²",
+   "price": 1900000,
+   "rooms": 1,
+   "area": 17.5,
+   "floor": "5/5",
+   "street": "Ижевск, жилой район Строитель, микрорайон Городок Строителей",
+   "house": "59А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 1900000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null
+  },
+  {
+   "id": "yandex-3478640830397162129",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640830397162129",
+   "title": "2-комн квартира, улица Орджоникидзе, д. 10, 35 м²",
+   "price": 2100000,
+   "rooms": 2,
+   "area": 35.0,
+   "floor": "3/9",
+   "street": "улица Орджоникидзе",
+   "house": "10",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2100000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8344523,
+   "lon": 53.2540156
+  },
+  {
+   "id": "yandex-2937852968646850901",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/2937852968646850901",
+   "title": "студия, Майская улица, д. 21, 18 м²",
+   "price": 2100000,
+   "rooms": 0,
+   "area": 18.0,
+   "floor": "7/9",
+   "street": "Майская улица",
+   "house": "21",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2100000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": "Центр",
+   "lat": 56.8700448,
+   "lon": 53.2192077
+  },
+  {
+   "id": "yandex-3478640806400272372",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640806400272372",
+   "title": "1-комн квартира, Орсовский переулок, д. 8, 26.7 м²",
+   "price": 2100000,
+   "rooms": 1,
+   "area": 26.7,
+   "floor": "1/3",
+   "street": "Орсовский переулок",
+   "house": "8",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2100000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.836861,
+   "lon": 53.1201804
+  },
+  {
+   "id": "yandex-5458469837125572720",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5458469837125572720",
+   "title": "1-комн квартира, Короткая улица, д. 85А, 32 м²",
+   "price": 2180000,
+   "rooms": 1,
+   "area": 32.0,
+   "floor": "2/2",
+   "street": "Короткая улица",
+   "house": "85А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2300000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 2180000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8081401,
+   "lon": 53.1766178
+  },
+  {
+   "id": "yandex-3478640752354042808",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640752354042808",
+   "title": "1-комн квартира, улица Коммунаров, д. 355, 17 м²",
+   "price": 2250000,
+   "rooms": 1,
+   "area": 17.0,
+   "floor": "3/5",
+   "street": "улица Коммунаров",
+   "house": "355",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2250000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": "Центр",
+   "lat": 56.8632813,
+   "lon": 53.2157
+  },
+  {
+   "id": "yandex-5458469837071169643",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5458469837071169643",
+   "title": "студия, Буммашевская улица, д. 4, 20 м²",
+   "price": 2299999,
+   "rooms": 0,
+   "area": 20.0,
+   "floor": "3/5",
+   "street": "Буммашевская улица",
+   "house": "4",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2299999
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.875204,
+   "lon": 53.2437292
+  },
+  {
+   "id": "yandex-3478640806403042873",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640806403042873",
+   "title": "2-комн квартира, улица 9 Января, д. 247А, 36 м²",
+   "price": 2300000,
+   "rooms": 2,
+   "area": 36.0,
+   "floor": "6/9",
+   "street": "улица 9 Января",
+   "house": "247А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2300000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8803902,
+   "lon": 53.2511774
+  },
+  {
+   "id": "yandex-5246545930600709526",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5246545930600709526",
+   "title": "2-комн квартира, Короткая улица, д. 120А, 38.9 м²",
+   "price": 2300000,
+   "rooms": 2,
+   "area": 38.9,
+   "floor": "1/2",
+   "street": "Короткая улица",
+   "house": "120А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2300000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8070115,
+   "lon": 53.1742134
+  },
+  {
+   "id": "yandex-3478640831400915993",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640831400915993",
+   "title": "студия, улица Тельмана, д. 12, 18.2 м²",
+   "price": 2350000,
+   "rooms": 0,
+   "area": 18.2,
+   "floor": "3/5",
+   "street": "улица Тельмана",
+   "house": "12",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2450000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 2350000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8510703,
+   "lon": 53.2363862
+  },
+  {
+   "id": "yandex-5458469837183780581",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5458469837183780581",
+   "title": "2-комн квартира, улица имени Репина, д. 21, 23.5 м²",
+   "price": 2370000,
+   "rooms": 2,
+   "area": 23.5,
+   "floor": "1/5",
+   "street": "улица имени Репина",
+   "house": "21",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2300000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 2370000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null
+  },
+  {
+   "id": "yandex-3669695589786215173",
+   "source": "yandex",
+   "url": "https://2bishop.ru/praprt/18013_2/134988436_18013_18/",
+   "title": "студия, Тверская улица, д. 55А, 20 м²",
+   "price": 2400000,
+   "rooms": 0,
+   "area": 20.0,
+   "floor": "14/20",
+   "street": "Тверская улица",
+   "house": "55А",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2180000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 2400000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8503837,
+   "lon": 53.1105904
+  },
+  {
+   "id": "yandex-5458469837071229011",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/5458469837071229011",
+   "title": "студия, Удмуртская улица, д. 235, 18.5 м²",
+   "price": 2400000,
+   "rooms": 0,
+   "area": 18.5,
+   "floor": "2/4",
+   "street": "Удмуртская улица",
+   "house": "235",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2400000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": "Центр",
+   "lat": 56.848581,
+   "lon": 53.2249725
+  },
+  {
+   "id": "yandex-5199856836488599147",
+   "source": "yandex",
+   "url": "https://alfa-izhevsk.ru/predlozhenija/kvartiry-i-komnaty/kvartiry/61746/",
+   "title": "студия, Пермская улица, д. 20, 44.6 м²",
+   "price": 2400000,
+   "rooms": 0,
+   "area": 44.6,
+   "floor": "1/2",
+   "street": "Пермская улица",
+   "house": "20",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2500000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 2400000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.7957962,
+   "lon": 53.1502851
+  },
+  {
+   "id": "yandex-2937852968648900554",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/2937852968648900554",
+   "title": "студия, Удмуртская улица, д. 235, 18.6 м²",
+   "price": 2449000,
+   "rooms": 0,
+   "area": 18.6,
+   "floor": "4/4",
+   "street": "Удмуртская улица",
+   "house": "235",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2449000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": "Центр",
+   "lat": 56.848581,
+   "lon": 53.2249725
+  },
+  {
+   "id": "yandex-3478640831284521594",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640831284521594",
+   "title": "2-комн квартира, Кирзаводская улица, д. 8, 41.2 м²",
+   "price": 2500000,
+   "rooms": 2,
+   "area": 41.2,
+   "floor": "1/2",
+   "street": "Кирзаводская улица",
+   "house": "8",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 2500000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8253193,
+   "lon": 53.1662037
+  },
+  {
+   "id": "yandex-3478640780840823337",
+   "source": "yandex",
+   "url": "https://realty.yandex.ru/offer/3478640780840823337",
+   "title": "2-комн квартира, Тверская улица, д. 1, 38 м²",
+   "price": 2500000,
+   "rooms": 2,
+   "area": 38.0,
+   "floor": "2/2",
+   "street": "Тверская улица",
+   "house": "1",
+   "is_new": false,
+   "price_history": [
+    {
+     "d": "2026-12-10",
+     "p": 25000000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 2500000
+    }
+   ],
+   "date_found": "2026-12-10",
+   "date_seen": "2026-12-10",
+   "district": null,
+   "lat": 56.8517482,
+   "lon": 53.1097631
   },
   {
    "id": "etagi-14983789",
