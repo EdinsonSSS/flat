@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Схема Б: слияние ручных выгрузок (букмарклет) в базу сайта.
 
-Выгрузки кладутся в data/inbox/*.json (формат — см. extract_saved_yandex.py
-или букмарклет со страницы README). Скрипт:
-  1) нормализует записи Яндекса к формату data.json (студии, этаж, адрес);
+Выгрузки кладутся в data/inbox/*.json (формат — см. extract_saved_yandex.py /
+extract_saved_domclick.py или букмарклет со страницы bookmarklets.html).
+Скрипт:
+  1) нормализует записи Яндекса и Домклик к формату data.json;
   2) вливает их в текущую базу: обновление цен, история цены, снижения;
+     дубли между источниками (одна квартира на двух площадках) пропускаются;
   3) отмечает обработанное в data/inbox_state.json (идемпотентно);
   4) обновляет changes.json / meta.json / history.json, геокодирует новые.
 
@@ -19,6 +21,7 @@ from scraper import (BASE, DATA, TODAY, load_json, save_json, norm_street,
 
 INBOX = os.path.join(DATA, "inbox")
 KEEP_DAYS = 14   # сколько дней объявление живёт без новых выгрузок
+SOURCES = ("yandex", "domclick")
 
 
 def norm_entity(e, dump_date):
@@ -62,6 +65,59 @@ def norm_entity(e, dump_date):
     return it
 
 
+def norm_entity_dc(e, dump_date):
+    """Запись Домклик -> нормализованное объявление (или None)."""
+    price = e.get("price")
+    if not price or e.get("isSold"):
+        return None
+    addr = (e.get("address") or {}).get("displayName") or ""
+    parts = [p.strip() for p in addr.split(",") if p.strip()]
+    if len(parts) > 1:          # первый элемент — город («Ижевск»), убираем
+        parts = parts[1:]
+    house, street = None, None
+    if len(parts) >= 2 and re.match(r"^\d+[а-яА-Яё]?$", parts[-1], re.I):
+        house, street = parts[-1], ", ".join(parts[:-1])
+    elif parts:
+        street = ", ".join(parts)
+    oi = e.get("objectInfo") or {}
+    rooms = oi.get("rooms")
+    area = oi.get("area")
+    hz = e.get("house") or {}
+    floor = (f"{oi['floor']}/{hz['floors']}"
+             if oi.get("floor") is not None and hz.get("floors") else None)
+    head = ("студия" if rooms == 0
+            else f"{rooms}-комн квартира" if rooms else "квартира")
+    title = f"{head}, {street or ''}"
+    if house:
+        title += f", д. {house}"
+    if area:
+        title += f", {area} м²"
+    it = {"id": f"domclick-{e.get('id')}", "source": "domclick",
+          "url": e.get("path"), "title": title.strip(", "),
+          "price": int(price), "rooms": rooms,
+          "area": float(area) if area else None, "floor": floor,
+          "street": street, "house": house, "is_new": False}
+    loc = e.get("location") or {}
+    if loc.get("lat"):           # Домклик отдаёт координаты сам
+        it["lat"], it["lon"] = loc["lat"], loc["lon"]
+    it["_hist"] = [{"d": dump_date, "p": int(price)}]
+    return it
+
+
+NORM_BY_SOURCE = {"yandex": norm_entity, "domclick": norm_entity_dc}
+
+
+def dup_key(it):
+    """Ключ склейки дублей между источниками: адрес + комнатность + площадь.
+    Берём последний сегмент улицы — Домклик добавляет приставку микрорайона
+    («Татарбазар м-н, улица Чкалова»), Яндекс пишет без неё."""
+    if not it.get("street") or not it.get("house") or it.get("rooms") is None:
+        return None
+    seg = it["street"].split(",")[-1].strip()
+    area = round(float(it["area"]), 1) if it.get("area") else None
+    return (norm_street(seg), str(it["house"]).lower(), it["rooms"], area)
+
+
 def main():
     state = load_json("inbox_state.json", {})
     os.makedirs(INBOX, exist_ok=True)
@@ -73,7 +129,7 @@ def main():
         for f in sorted(os.listdir(d)):
             if not f.endswith(".json") or f == "inbox_state.json":
                 continue
-            if d == INBOX or f.startswith("yandex-"):
+            if d == INBOX or f.startswith(("yandex-", "domclick-")):
                 cands.append((os.path.join(d, f), pref + f))
     fresh_dumps = []
     for path, key in cands:
@@ -83,7 +139,7 @@ def main():
         except Exception as e:
             print(f"inbox: {fn}: битый JSON — пропуск ({e})")
             continue
-        if d.get("source") != "yandex":
+        if d.get("source") not in SOURCES:
             continue
         saved = (d.get("savedAt") or "")[:10] or TODAY
         if state.get(fn, {}).get("savedAt") == saved:
@@ -95,7 +151,18 @@ def main():
         return
 
     items = {i["id"]: i for i in load_json("data.json", {"items": []}).get("items", [])}
+    # устаревшие (не видны 14+ дней) выбрасываем ДО склейки дублей, чтобы
+    # протухшая карточка Яндекса не блокировала свежую выгрузку Домклик
+    cut0 = date.today().toordinal() - KEEP_DAYS
+    items = {k: v for k, v in items.items()
+             if date.fromisoformat(v.get("date_seen") or TODAY).toordinal() >= cut0}
     central = [norm_street(s) for s in load_json("central_streets.json", [])]
+    # ключи существующих объявлений — для склейки дублей между площадками
+    src_by_key = {}
+    for i in items.values():
+        k = dup_key(i)
+        if k and i.get("id"):
+            src_by_key[k] = (i["id"], i.get("source"))
     changes = load_json("changes.json", {"date": TODAY, "new": [], "price_drops": []})
     new_list = {c["id"]: c for c in changes.get("new", [])}
     drops = {c["id"]: c for c in changes.get("price_drops", [])}
@@ -104,11 +171,18 @@ def main():
     for fn, d, saved in fresh_dumps:
         ok = 0
         for e in d.get("entities") or []:
-            it = norm_entity(e, saved)
+            it = NORM_BY_SOURCE[d["source"]](e, saved)
             if not it or it["price"] > MAX_PRICE_KEEP:
                 continue
             if it["rooms"] is not None and it["rooms"] not in ROOMS_KEEP:
                 continue
+            k = dup_key(it)
+            if k:
+                ex_id, ex_src = src_by_key.get(k, (None, None))
+                if ex_id and ex_id != it["id"] and ex_src != it["source"]:
+                    continue    # та же квартира на другой площадке — одна карточка
+                if not ex_id:
+                    src_by_key[k] = (it["id"], it["source"])
             hist = it.pop("_hist")
             old = items.get(it["id"])
             if old:
@@ -154,9 +228,11 @@ def main():
     save_json("changes.json", changes)
 
     meta = load_json("meta.json", {"sources": {}})
-    ycount = sum(1 for i in out if i.get("source") == "yandex")
-    meta["sources"]["yandex"] = {"ok": True, "count": ycount, "at": TODAY,
-                                 "sec": None, "err": None}
+    for src in SOURCES:
+        cnt = sum(1 for i in out if i.get("source") == src)
+        if cnt or src in meta["sources"]:
+            meta["sources"][src] = {"ok": True, "count": cnt, "at": TODAY,
+                                    "sec": None, "err": None}
     save_json("meta.json", meta)
 
     h = load_json("history.json", {"dates": [], "median_pm2": [], "counts": []})
@@ -171,8 +247,11 @@ def main():
     save_json("history.json", h)
     save_json("inbox_state.json", state)
 
+    by = {s: sum(1 for i in out if i.get("source") == s) for s in SOURCES}
+    extra = sum(1 for i in out if i.get("source") not in SOURCES)
     print(f"merge_inbox: новых {n_new}, всего в базе {len(out)} "
-          f"(yandex: {ycount})")
+          + ", ".join(f"{s}: {c}" for s, c in by.items() if c)
+          + (f", прочие: {extra}" if extra else ""))
 
 
 if __name__ == "__main__":
