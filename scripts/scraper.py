@@ -152,9 +152,9 @@ def _etagi_parse(html):
         street = meta.get("street")
         house = r.get("house_num") or r.get("house_address_number")
         floor, floors, area = r.get("floor"), r.get("floors"), r.get("square")
-        rooms_txt = ("квартира-студия" if rooms == 0
-                     else f"{rooms}-комн" if rooms else "квартира")
-        title = f"{rooms_txt} квартира, {street or ''}"
+        rooms_txt = ("студия" if rooms == 0
+                     else f"{rooms}-комн квартира" if rooms else "квартира")
+        title = f"{rooms_txt}, {street or ''}"
         if house:
             title += f", д. {house}"
         if area:
@@ -277,7 +277,11 @@ def main():
                                      "sec": round(time.time() - t0, 1),
                                      "err": str(e)[:200]}
 
-    merged, new_list, drops = {}, [], []
+    # Источники, которые в этом прогоне не собирались (например, yandex из
+    # ручных выгрузок схемы Б), не выбрасываем — их обновляет merge_inbox.py
+    scraped = {s.strip() for s in args.sources.split(",") if s.strip()}
+    merged = {k: v for k, v in old_items.items() if v.get("source") not in scraped}
+    new_list, drops = [], []
     for it in fresh:
         if not it.get("price") or it["price"] > MAX_PRICE_KEEP:
             continue
