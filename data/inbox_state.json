@@ -6,5 +6,9 @@
  "inbox/yandex-2026-12-10.json": {
   "savedAt": "2026-12-10",
   "merged": 19
+ },
+ "inbox/domclick-2026-12-10.json": {
+  "savedAt": "2026-12-10",
+  "merged": 8
  }
 }

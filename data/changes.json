@@ -1,5 +1,60 @@
 {
  "date": "2026-12-10",
- "new": [],
+ "new": [
+  {
+   "id": "etagi-14983719",
+   "title": "студия, Парковая, д. 5а, 30 м²",
+   "url": "https://izh.etagi.com/realty/offer/14983719/",
+   "price": 5000000
+  },
+  {
+   "id": "domclick-2082828836",
+   "title": "1-комн квартира, Малиновая Гора м-н, переулок Джамбула, д. 9, 27 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2082828836",
+   "price": 2100000
+  },
+  {
+   "id": "domclick-2082741047",
+   "title": "студия, Владимирский м-н, Бережковая улица, д. 9, 21.2 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2082741047",
+   "price": 1800000
+  },
+  {
+   "id": "domclick-2082729255",
+   "title": "студия, Железнодорожный вокзал м-н, улица Гагарина, д. 32, 19 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2082729255",
+   "price": 1850000
+  },
+  {
+   "id": "domclick-2082273416",
+   "title": "студия, Ворошилова м-н, улица Ворошилова, д. 1, 18.5 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2082273416",
+   "price": 2100000
+  },
+  {
+   "id": "domclick-2082221134",
+   "title": "студия, переулок Щедрина, д. 16, 23 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2082221134",
+   "price": 1900000
+  },
+  {
+   "id": "domclick-2081649508",
+   "title": "1-комн квартира, Машиностроитель м-н, улица Городок Машиностроителей, д. 78а, 22.4 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2081649508",
+   "price": 1050000
+  },
+  {
+   "id": "domclick-2081436234",
+   "title": "2-комн квартира, Буммаш м-н, Буммашевская улица, д. 4, 23.6 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2081436234",
+   "price": 2300000
+  },
+  {
+   "id": "domclick-2071930094",
+   "title": "2-комн квартира, Машиностроитель м-н, улица Городок Машиностроителей, д. 78а, 22 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2071930094",
+   "price": 1650000
+  }
+ ],
  "price_drops": []
 }
