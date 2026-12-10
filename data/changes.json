@@ -1,30 +1,5 @@
 {
  "date": "2026-12-10",
- "new": [
-  {
-   "id": "etagi-15009165",
-   "title": "студия, Воткинское шоссе, д. 166б, 11.5 м²",
-   "url": "https://izh.etagi.com/realty/offer/15009165/",
-   "price": 650000
-  },
-  {
-   "id": "etagi-15008559",
-   "title": "1-комн квартира, Степана Разина, д. 56, 36 м²",
-   "url": "https://izh.etagi.com/realty/offer/15008559/",
-   "price": 3749000
-  },
-  {
-   "id": "etagi-15000125",
-   "title": "студия, Ключевой Посёлок, д. 23а, 23 м²",
-   "url": "https://izh.etagi.com/realty/offer/15000125/",
-   "price": 4500000
-  },
-  {
-   "id": "etagi-14983789",
-   "title": "студия, Орджоникидзе, д. 14, 27 м²",
-   "url": "https://izh.etagi.com/realty/offer/14983789/",
-   "price": 2600000
-  }
- ],
+ "new": [],
  "price_drops": []
 }

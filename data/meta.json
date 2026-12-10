@@ -4,14 +4,14 @@
    "ok": true,
    "count": 240,
    "at": "2026-12-10",
-   "sec": 30.8,
+   "sec": 27.6,
    "err": null
   },
   "etagi": {
    "ok": true,
    "count": 30,
    "at": "2026-12-10",
-   "sec": 2.8,
+   "sec": 3.1,
    "err": null
   },
   "mirkvartir": {
@@ -22,5 +22,5 @@
    "err": null
   }
  },
- "last_run": "2026-12-10T05:00"
+ "last_run": "2026-12-10T05:18"
 }
