@@ -92,8 +92,12 @@ def norm_entity_dc(e, dump_date):
         title += f", д. {house}"
     if area:
         title += f", {area} м²"
+    url = e.get("path") or ""
+    if url and not url.startswith(("http://", "https://")):
+        # path бывает относительным («/buy/flat/1/») или без схемы («izhevsk.domclick.ru/…»)
+        url = ("https://domclick.ru" + url) if url.startswith("/") else ("https://" + url)
     it = {"id": f"domclick-{e.get('id')}", "source": "domclick",
-          "url": e.get("path"), "title": title.strip(", "),
+          "url": url, "title": title.strip(", "),
           "price": int(price), "rooms": rooms,
           "area": float(area) if area else None, "floor": floor,
           "street": street, "house": house, "is_new": False}
