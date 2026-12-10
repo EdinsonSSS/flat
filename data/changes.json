@@ -1,35 +1,29 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "new": [
   {
-   "id": "etagi-4702567",
-   "title": "1-комн квартира, 9-я Подлесная, д. 27а, 9.8 м²",
-   "url": "https://izh.etagi.com/realty/offer/4702567/",
-   "price": 600000
+   "id": "etagi-15009165",
+   "title": "студия, Воткинское шоссе, д. 166б, 11.5 м²",
+   "url": "https://izh.etagi.com/realty/offer/15009165/",
+   "price": 650000
   },
   {
-   "id": "etagi-14990771",
-   "title": "2-комн квартира, Михаила Петрова, д. 7, 43.3 м²",
-   "url": "https://izh.etagi.com/realty/offer/14990771/",
-   "price": 4650000
+   "id": "etagi-15008559",
+   "title": "1-комн квартира, Степана Разина, д. 56, 36 м²",
+   "url": "https://izh.etagi.com/realty/offer/15008559/",
+   "price": 3749000
   },
   {
-   "id": "etagi-14834276",
-   "title": "квартира-студия квартира, Локомотивная, д. 35, 31.5 м²",
-   "url": "https://izh.etagi.com/realty/offer/14834276/",
-   "price": 3900000
+   "id": "etagi-15000125",
+   "title": "студия, Ключевой Посёлок, д. 23а, 23 м²",
+   "url": "https://izh.etagi.com/realty/offer/15000125/",
+   "price": 4500000
   },
   {
-   "id": "etagi-14981496",
-   "title": "1-комн квартира, Труда, д. 10, 30.7 м²",
-   "url": "https://izh.etagi.com/realty/offer/14981496/",
-   "price": 4000000
-  },
-  {
-   "id": "etagi-14976244",
-   "title": "1-комн квартира, Тимирязева, д. 21а, 36 м²",
-   "url": "https://izh.etagi.com/realty/offer/14976244/",
-   "price": 4400000
+   "id": "etagi-14983789",
+   "title": "студия, Орджоникидзе, д. 14, 27 м²",
+   "url": "https://izh.etagi.com/realty/offer/14983789/",
+   "price": 2600000
   }
  ],
  "price_drops": []
