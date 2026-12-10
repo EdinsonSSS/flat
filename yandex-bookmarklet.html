@@ -28,11 +28,11 @@ pre{background:#0f1720;color:#d8e2ee;border-radius:10px;padding:12px;overflow-x:
 <body>
 <div class="wrap">
   <h1>Букмарклет «Яндекс · выгрузка»</h1>
-  <p class="sub">Одна закладка в браузере — и любая твоя выборка на realty.yandex.ru скачивается файлом для сайта мониторинга. Работает с живой сессией: капчу браузер уже прошёл, букмарклет лишь читает данные со страницы.</p>
+  <p class="sub">Одна закладка в браузере — и любая твоя выборка на realty.yandex.ru скачивается файлом для сайта мониторинга. Работает с живой сессией: капчу браузер уже прошёл, букмарклет лишь дочитывает данные той же страницей, что и Ctrl+S.</p>
 
   <div class="card">
     <h2>Установка — способ 1 (перетащить)</h2>
-    <p>Перетащи эту кнопку на панель закладок браузера (Ctrl+Shift+B, если панель скрыта):</p>
+    <p>Перетащи эту кнопку на панель закладок браузера (Ctrl+Shift+B, если панель скрыта). <b>Если ставил старую версию — сначала удали её</b>, чтобы не путаться.</p>
     <p><a id="bm" class="btn" href="#" onclick="return false">▶ Яндекс·выгрузка</a></p>
     <h2>Установка — способ 2 (скопировать)</h2>
     <p>Создай любую закладку (Ctrl+D → «Больше»/«Изменить»), в поле адреса вставь скопированный код:</p>
@@ -42,12 +42,12 @@ pre{background:#0f1720;color:#d8e2ee;border-radius:10px;padding:12px;overflow-x:
   <div class="card">
     <h2>Как пользоваться</h2>
     <ol>
-      <li>Открой свою выборку на realty.yandex.ru (список объявлений, как обычно).</li>
-      <li>Кликни закладку «▶ Яндекс·выгрузка». Букмарклет сам обойдёт все страницы выборки и скачает файл <code>yandex-ГГГГ-ММ-ДД.json</code>.</li>
-      <li>Загрузи файл в репозиторий: папка <code>data/inbox/</code> → Add file → upload.</li>
+      <li>Открой свою выборку на realty.yandex.ru (страница со списком объявлений, любая страница выдачи).</li>
+      <li>Кликни закладку «▶ Яндекс·выгрузка». Букмарклет сам запросит данные со всех страниц выборки и скачает файл <code>yandex-ГГГГ-ММ-ДД.json</code>. Кликать можно с любой страницы выдачи — адрес текущей страницы используется как основа.</li>
+      <li>Загрузи файл в репозиторий (Add file → Upload files — можно прямо в корень; или в папку <code>data/inbox/</code>).</li>
       <li>Дальше автоматически: ежедневный workflow в 06:00 (Ижевск) или ручной Run workflow вольёт объявления в сайт и email-дайджест.</li>
     </ol>
-    <p class="note">Объявление живёт в базе 14 дней с даты последней выгрузки — запускай букмарклет хотя бы раз в неделю. Выгрузка берёт те объявления, которые видны на странице (твои фильтры выборки).</p>
+    <p class="note">Объявление живёт в базе 14 дней с даты последней выгрузки — запускай букмарклет хотя бы раз в неделю. Выгрузка берёт те объявления, которые видны в выборке (твои фильтры). Если выскочит капча — реши её на странице, потом нажми закладку ещё раз.</p>
   </div>
 
   <div class="card">
@@ -55,7 +55,7 @@ pre{background:#0f1720;color:#d8e2ee;border-radius:10px;padding:12px;overflow-x:
     <ol>
       <li>На странице выборки: Ctrl+S → «Веб-страница полностью».</li>
       <li>Локально: <code>python scripts/extract_saved_yandex.py "файл.html" --out data/inbox/yandex-2026-12-10.json</code></li>
-      <li>Полученный <code>.json</code> — так же в <code>data/inbox/</code>.</li>
+      <li>Полученный <code>.json</code> — так же в репозиторий.</li>
     </ol>
   </div>
 
@@ -65,7 +65,7 @@ pre{background:#0f1720;color:#d8e2ee;border-radius:10px;padding:12px;overflow-x:
 
 <script>
 'use strict';
-const CODE = `(async()=>{try{const K=['offerId','url','price','roomsTotal','roomsTotalKey','area','floorsOffered','floorsTotal','flatType','newBuilding','creationDate','updateDate'];const pt=t=>{const a=t.indexOf('{'),b=t.lastIndexOf('}')+1;if(a<0||b<=a)throw new Error('INITIAL_STATE не найден');return JSON.parse(t.slice(a,b))};const sp=e=>{const o={};K.forEach(k=>{if(k in e)o[k]=e[k]});o.location={address:((e.location||{}).address)||''};return o};const el=document.getElementById('initial_state_script');if(!el)throw new Error('Открой страницу выдачи realty.yandex.ru (список объявлений)');let st=pt(el.textContent);const so=(st.search&&st.search.offers)||{};const total=(so.pager||{}).totalPages||1;const map={};const add=a=>(a||[]).forEach(e=>{if(e.offerId)map[e.offerId]=sp(e)});add(so.entities);const base=new URL(location.href);for(let p=2;p<=total;p++){base.searchParams.set('p',p);const r=await fetch(base.toString(),{credentials:'same-origin'});const t=await r.text();const d=new DOMParser().parseFromString(t,'text/html');const s2=d.getElementById('initial_state_script');if(!s2)throw new Error('Страница '+p+': данные не получены (капча? открой её в браузере, реши проверку и повтори)');add(((pt(s2.textContent).search||{}).offers||{}).entities);await new Promise(r=>setTimeout(r,800))}const ds=new Date().toISOString().slice(0,10);const dump={source:'yandex',savedAt:new Date().toISOString(),url:'https://realty.yandex.ru/izhevsk/kupit/kvartira/',entities:Object.values(map)};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(dump)],{type:'application/json'}));a.download='yandex-'+ds+'.json';document.body.appendChild(a);a.click();a.remove();alert('Готово: '+dump.entities.length+' объявлений, страниц: '+total+'. Файл yandex-'+ds+'.json загрузи в репо (Add file → Upload files, корень или data/inbox/)')}catch(e){alert('Букмарклет: '+e.message)}})();`;
+const CODE = `(async()=>{try{const K=['offerId','url','price','roomsTotal','roomsTotalKey','area','floorsOffered','floorsTotal','flatType','newBuilding','creationDate','updateDate'];const pt=t=>{const d=new DOMParser().parseFromString(t,'text/html');const s=d.getElementById('initial_state_script');if(!s)throw new Error('Сервер отдал страницу без данных (капча? реши её в браузере и повтори)');const x=s.textContent,a=x.indexOf('{'),b=x.lastIndexOf('}')+1;if(a<0||b<=a)throw new Error('INITIAL_STATE не найден');return JSON.parse(x.slice(a,b))};const sp=e=>{const o={};K.forEach(k=>{if(k in e)o[k]=e[k]});o.location={address:((e.location||{}).address)||''};return o};const map={};const add=a=>(a||[]).forEach(e=>{if(e&&e.offerId)map[e.offerId]=sp(e)});const u1=new URL(location.href);const st=pt(await (await fetch(u1.toString(),{credentials:'same-origin'})).text());const so=(st.search&&st.search.offers)||{};const total=(so.pager||{}).totalPages||1,cur=(so.pager||{}).page||0;add(so.entities);const base=new URL(u1.toString());for(let p=1;p<=total;p++){if(p===cur+1)continue;base.searchParams.set('p',p);const r=await fetch(base.toString(),{credentials:'same-origin'});add(((pt(await r.text()).search||{}).offers||{}).entities);await new Promise(z=>setTimeout(z,700))}const n=Object.keys(map).length;if(!n)throw new Error('Объявлений не найдено — открой страницу со списком объявлений');const ds=new Date().toISOString().slice(0,10);const dump={source:'yandex',savedAt:new Date().toISOString(),url:'https://realty.yandex.ru/izhevsk/kupit/kvartira/',entities:Object.values(map)};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(dump)],{type:'application/json'}));a.download='yandex-'+ds+'.json';document.body.appendChild(a);a.click();a.remove();alert('Готово: '+n+' объявлений, страниц: '+total+'. Файл yandex-'+ds+'.json загрузи в репо (Add file → Upload files, корень или data/inbox/)')}catch(e){alert('Букмарклет: '+e.message)}})();`;
 
 document.getElementById('bm').href = 'javascript:' + encodeURIComponent(CODE);
 document.getElementById('code').textContent = 'javascript:' + CODE;
