@@ -1,5 +1,84 @@
 {
- "date": "2026-12-10",
- "new": [],
+ "date": "2026-12-11",
+ "new": [
+  {
+   "id": "cian-331829247",
+   "title": "1-комн квартира, проезд Бабушкина, д. 21, 28.8 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/331829247/",
+   "price": 700000
+  },
+  {
+   "id": "cian-332374832",
+   "title": "квартира, улица Халтурина, д. 53, 20 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/332374832/",
+   "price": 1210000
+  },
+  {
+   "id": "cian-332871705",
+   "title": "квартира, улица Картофельная, д. 10, 32 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/332871705/",
+   "price": 830000
+  },
+  {
+   "id": "cian-335067395",
+   "title": "2-комн квартира, улица Буммашевская, д. 4, 23.6 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/335067395/",
+   "price": 2300000
+  },
+  {
+   "id": "cian-336378367",
+   "title": "1-комн квартира, переулок Железнодорожный, д. 36, 30 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/336378367/",
+   "price": 1150000
+  },
+  {
+   "id": "cian-336436369",
+   "title": "квартира, переулок Щедрина, д. 16, 23 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/336436369/",
+   "price": 1790000
+  },
+  {
+   "id": "cian-336530331",
+   "title": "квартира, улица Ворошилова, д. 1, 18.5 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/336530331/",
+   "price": 2100000
+  },
+  {
+   "id": "cian-336887637",
+   "title": "квартира, улица Буммашевская, д. 16, 18 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/336887637/",
+   "price": 1900000
+  },
+  {
+   "id": "cian-336985580",
+   "title": "1-комн квартира, проезд Смирнова, д. 135, 35 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/336985580/",
+   "price": 1480000
+  },
+  {
+   "id": "cian-337409943",
+   "title": "квартира, улица Буммашевская, д. 4, 20 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/337409943/",
+   "price": 2299999
+  },
+  {
+   "id": "cian-337537818",
+   "title": "1-комн квартира, улица 50 лет Пионерии, д. 23, 18 м²",
+   "url": "https://izhevsk.cian.ru/sale/flat/337537818/",
+   "price": 1850000
+  },
+  {
+   "id": "domclick-2058032065",
+   "title": "2-комн квартира, Ижевск, улица Карла Маркса, д. 177, 22.3 м²",
+   "url": "https://domclick.ru/card/sale__flat__2058032065",
+   "price": 1100000
+  },
+  {
+   "id": "domclick-2082872697",
+   "title": "студия, Ворошилова м-н, улица Ворошилова, д. 1, 18.5 м²",
+   "url": "https://izhevsk.domclick.ru/card/sale__flat__2082872697",
+   "price": 1990000
+  }
+ ],
  "price_drops": []
 }

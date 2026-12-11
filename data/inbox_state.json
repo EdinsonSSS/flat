@@ -10,5 +10,13 @@
  "inbox/domclick-2026-12-10.json": {
   "savedAt": "2026-12-10",
   "merged": 8
+ },
+ "inbox/cian-2026-12-11.json": {
+  "savedAt": "2026-12-11",
+  "merged": 11
+ },
+ "inbox/domclick-2026-12-11.json": {
+  "savedAt": "2026-12-11",
+  "merged": 9
  }
 }
