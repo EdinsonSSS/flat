@@ -4,7 +4,7 @@
 Выгрузки кладутся в data/inbox/*.json (формат — см. extract_saved_yandex.py /
 extract_saved_domclick.py или букмарклет со страницы bookmarklets.html).
 Скрипт:
-  1) нормализует записи Яндекса и Домклик к формату data.json;
+  1) нормализует записи Яндекса, Домклик и ЦИАН к формату data.json;
   2) вливает их в текущую базу: обновление цен, история цены, снижения;
      дубли между источниками (одна квартира на двух площадках) пропускаются;
   3) отмечает обработанное в data/inbox_state.json (идемпотентно);
@@ -21,7 +21,19 @@ from scraper import (BASE, DATA, TODAY, load_json, save_json, norm_street,
 
 INBOX = os.path.join(DATA, "inbox")
 KEEP_DAYS = 14   # сколько дней объявление живёт без новых выгрузок
-SOURCES = ("yandex", "domclick")
+SOURCES = ("yandex", "domclick", "cian")
+
+# тип улицы после названия («Буммашевская улица») переставляем вперёд —
+# Домклик и Яндекс пишут «улица Буммашевская», иначе склейка дублей не сработает
+_STREET_TYPES = ("улица", "переулок", "проезд", "проспект", "бульвар")
+
+
+def canon_street(s):
+    s = (s or "").strip()
+    for t in _STREET_TYPES:
+        if s.lower().endswith(" " + t):
+            return t + " " + s[: -(len(t) + 1)]
+    return s
 
 
 def norm_entity(e, dump_date):
@@ -108,7 +120,38 @@ def norm_entity_dc(e, dump_date):
     return it
 
 
-NORM_BY_SOURCE = {"yandex": norm_entity, "domclick": norm_entity_dc}
+def norm_entity_cian(e, dump_date):
+    """Запись ЦИАН -> нормализованное объявление (или None)."""
+    price = e.get("price")
+    if not price or e.get("isSold"):
+        return None
+    street = canon_street(e.get("street"))
+    house = e.get("house")
+    rooms = e.get("rooms")      # ЦИАН не размечает комнатность у части лотов
+    area = e.get("area")
+    fl, fls = e.get("floor"), e.get("floors")
+    floor = (f"{fl}/{fls}" if fl is not None and fls else None)
+    head = ("студия" if rooms == 0
+            else f"{rooms}-комн квартира" if rooms else "квартира")
+    title = f"{head}, {street or ''}"
+    if house:
+        title += f", д. {house}"
+    if area:
+        title += f", {area} м²"
+    it = {"id": f"cian-{e.get('id')}", "source": "cian",
+          "url": e.get("url") or "", "title": title.strip(", "),
+          "price": int(price), "rooms": rooms,
+          "area": float(area) if area else None, "floor": floor,
+          "street": street, "house": house,
+          "is_new": bool(e.get("isNew"))}
+    if e.get("lat"):            # ЦИАН отдаёт координаты сам
+        it["lat"], it["lon"] = e["lat"], e["lon"]
+    it["_hist"] = [{"d": dump_date, "p": int(price)}]
+    return it
+
+
+NORM_BY_SOURCE = {"yandex": norm_entity, "domclick": norm_entity_dc,
+                  "cian": norm_entity_cian}
 
 
 def dup_key(it):
@@ -133,7 +176,7 @@ def main():
         for f in sorted(os.listdir(d)):
             if not f.endswith(".json") or f == "inbox_state.json":
                 continue
-            if d == INBOX or f.startswith(("yandex-", "domclick-")):
+            if d == INBOX or f.startswith(("yandex-", "domclick-", "cian-")):
                 cands.append((os.path.join(d, f), pref + f))
     fresh_dumps = []
     for path, key in cands:
