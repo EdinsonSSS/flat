@@ -3,15 +3,15 @@
   "restate": {
    "ok": true,
    "count": 240,
-   "at": "2026-12-12",
-   "sec": 35.1,
+   "at": "2026-12-13",
+   "sec": 34.1,
    "err": null
   },
   "etagi": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-12",
-   "sec": 3.5,
+   "at": "2026-12-13",
+   "sec": 5.2,
    "err": null
   },
   "mirkvartir": {
@@ -43,5 +43,5 @@
    "err": null
   }
  },
- "last_run": "2026-12-12T16:39"
+ "last_run": "2026-12-13T15:42"
 }
