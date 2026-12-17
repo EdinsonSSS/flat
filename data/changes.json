@@ -1,5 +1,264 @@
 {
- "date": "2026-12-16",
- "new": [],
+ "date": "2026-12-17",
+ "new": [
+  {
+   "id": "restate-18235459240",
+   "title": "2-комн квартира, Пушкинская улица, 232, д. 232, 42 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pushkinskaya-ulica-232-18235459240/",
+   "price": 4800000
+  },
+  {
+   "id": "restate-18235455882",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235455882/",
+   "price": 3400000
+  },
+  {
+   "id": "restate-18235450325",
+   "title": "1-комн квартира, Пушкинская улица, 264, д. 264, 29 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-264-18235450325/",
+   "price": 4250000
+  },
+  {
+   "id": "restate-18235444608",
+   "title": "1-комн квартира, Песочная улица, 26, д. 26, 31 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pesochnaya-ulica-26-18235444608/",
+   "price": 3800000
+  },
+  {
+   "id": "restate-18235427462",
+   "title": "1-комн квартира, улица Баранова, 82, д. 82, 30.80 м², 14/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-baranova-82-18235427462/",
+   "price": 4750000
+  },
+  {
+   "id": "restate-18235417848",
+   "title": "2-комн квартира, Раздольная ул., 12, 55 м², 2/3 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-razdolnaya-ul-12-18235417848/",
+   "price": 4750000
+  },
+  {
+   "id": "restate-18235380361",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235380361/",
+   "price": 3300000
+  },
+  {
+   "id": "restate-18235292472",
+   "title": "2-комн квартира, Пушкинская улица, 226, д. 226, 42 м², 2/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pushkinskaya-ulica-226-18235292472/",
+   "price": 4500000
+  },
+  {
+   "id": "restate-18235292473",
+   "title": "2-комн квартира, Пушкинская улица, 233, д. 233, 45 м², 2/6 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pushkinskaya-ulica-233-18235292473/",
+   "price": 4500000
+  },
+  {
+   "id": "restate-18235267219",
+   "title": "1-комн квартира, ул Городок Строителей, 59а, д. 59а, 18 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ul-gorodok-stroiteley-59a-18235267219/",
+   "price": 1900000
+  },
+  {
+   "id": "restate-18235233959",
+   "title": "1-комн квартира, ГСК Машиностроитель, 100, 30 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-gsk-mashinostroitel-100-18235233959/",
+   "price": 3099000
+  },
+  {
+   "id": "restate-115457306",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 2/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457306/",
+   "price": 4449000
+  },
+  {
+   "id": "restate-18235427462",
+   "title": "1-комн квартира, улица Баранова, 82, д. 82, 30.80 м², 14/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-baranova-82-18235427462/",
+   "price": 4750000
+  },
+  {
+   "id": "restate-18235380361",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235380361/",
+   "price": 3300000
+  },
+  {
+   "id": "restate-18235444608",
+   "title": "1-комн квартира, Песочная улица, 26, д. 26, 31 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pesochnaya-ulica-26-18235444608/",
+   "price": 3800000
+  },
+  {
+   "id": "restate-18235267219",
+   "title": "1-комн квартира, ул Городок Строителей, 59а, д. 59а, 18 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ul-gorodok-stroiteley-59a-18235267219/",
+   "price": 1900000
+  },
+  {
+   "id": "restate-18235455882",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235455882/",
+   "price": 3400000
+  },
+  {
+   "id": "restate-18235450325",
+   "title": "1-комн квартира, Пушкинская улица, 264, д. 264, 29 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-264-18235450325/",
+   "price": 4250000
+  },
+  {
+   "id": "restate-18235427462",
+   "title": "1-комн квартира, улица Баранова, 82, д. 82, 30.80 м², 14/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-baranova-82-18235427462/",
+   "price": 4750000
+  },
+  {
+   "id": "restate-18235380361",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235380361/",
+   "price": 3300000
+  },
+  {
+   "id": "restate-18235444608",
+   "title": "1-комн квартира, Песочная улица, 26, д. 26, 31 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pesochnaya-ulica-26-18235444608/",
+   "price": 3800000
+  },
+  {
+   "id": "restate-18235267219",
+   "title": "1-комн квартира, ул Городок Строителей, 59а, д. 59а, 18 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ul-gorodok-stroiteley-59a-18235267219/",
+   "price": 1900000
+  },
+  {
+   "id": "restate-18235455882",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235455882/",
+   "price": 3400000
+  },
+  {
+   "id": "restate-18235450325",
+   "title": "1-комн квартира, Пушкинская улица, 264, д. 264, 29 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-264-18235450325/",
+   "price": 4250000
+  },
+  {
+   "id": "restate-18235427462",
+   "title": "1-комн квартира, улица Баранова, 82, д. 82, 30.80 м², 14/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-baranova-82-18235427462/",
+   "price": 4750000
+  },
+  {
+   "id": "restate-18235380361",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235380361/",
+   "price": 3300000
+  },
+  {
+   "id": "restate-18235444608",
+   "title": "1-комн квартира, Песочная улица, 26, д. 26, 31 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pesochnaya-ulica-26-18235444608/",
+   "price": 3800000
+  },
+  {
+   "id": "restate-18235267219",
+   "title": "1-комн квартира, ул Городок Строителей, 59а, д. 59а, 18 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ul-gorodok-stroiteley-59a-18235267219/",
+   "price": 1900000
+  },
+  {
+   "id": "restate-18235455882",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235455882/",
+   "price": 3400000
+  },
+  {
+   "id": "restate-18235450325",
+   "title": "1-комн квартира, Пушкинская улица, 264, д. 264, 29 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-264-18235450325/",
+   "price": 4250000
+  },
+  {
+   "id": "restate-18235450325",
+   "title": "1-комн квартира, Пушкинская улица, 264, д. 264, 29 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pushkinskaya-ulica-264-18235450325/",
+   "price": 4250000
+  },
+  {
+   "id": "restate-18235444608",
+   "title": "1-комн квартира, Песочная улица, 26, д. 26, 31 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-pesochnaya-ulica-26-18235444608/",
+   "price": 3800000
+  },
+  {
+   "id": "restate-18235427462",
+   "title": "1-комн квартира, улица Баранова, 82, д. 82, 30.80 м², 14/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-baranova-82-18235427462/",
+   "price": 4750000
+  },
+  {
+   "id": "restate-18235380361",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235380361/",
+   "price": 3300000
+  },
+  {
+   "id": "restate-18235455882",
+   "title": "1-комн квартира, Оранжерейная улица, 1, д. 1, 31.20 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-oranzhereynaya-ulica-1-18235455882/",
+   "price": 3400000
+  },
+  {
+   "id": "restate-18235267219",
+   "title": "1-комн квартира, ул Городок Строителей, 59а, д. 59а, 18 м², 5/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ul-gorodok-stroiteley-59a-18235267219/",
+   "price": 1900000
+  },
+  {
+   "id": "restate-18235233959",
+   "title": "1-комн квартира, ГСК Машиностроитель, 100, 30 м², 3/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-gsk-mashinostroitel-100-18235233959/",
+   "price": 3099000
+  },
+  {
+   "id": "restate-115457306",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 2/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457306/",
+   "price": 4449000
+  },
+  {
+   "id": "restate-115457432",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 5/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457432/",
+   "price": 4547000
+  },
+  {
+   "id": "restate-115457409",
+   "title": "1-комн квартира в новом доме, Якшур-Бодьинский тракт, 1, д. 1, 30 м², 7/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-novostroiki-yakshur-bodinskiy-trakt-1-115457409/",
+   "price": 4718000
+  },
+  {
+   "id": "etagi-15079917",
+   "title": "2-комн квартира, Автозаводская, д. 15, 50.2 м²",
+   "url": "https://izh.etagi.com/realty/offer/15079917/",
+   "price": 5000000
+  },
+  {
+   "id": "etagi-15072129",
+   "title": "2-комн квартира, Орджоникидзе, д. 30, 43.4 м²",
+   "url": "https://izh.etagi.com/realty/offer/15072129/",
+   "price": 4000000
+  },
+  {
+   "id": "etagi-15052034",
+   "title": "2-комн квартира, Степана Разина, д. 48, 50 м²",
+   "url": "https://izh.etagi.com/realty/offer/15052034/",
+   "price": 4400000
+  }
+ ],
  "price_drops": []
 }
