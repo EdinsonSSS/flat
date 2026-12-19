@@ -1,50 +1,36 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "new": [
   {
-   "id": "restate-18235468669",
-   "title": "2-комн квартира, Пушкинская улица, 232, д. 232, 42.40 м², 5/5 эт.",
-   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pushkinskaya-ulica-232-18235468669/",
-   "price": 4800000
+   "id": "restate-18235482473",
+   "title": "1-комн квартира, Заречное шоссе, 33, д. 33, 28.40 м², 3/9 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-zarechnoe-shosse-33-18235482473/",
+   "price": 4000000
   },
   {
-   "id": "etagi-14872952",
-   "title": "1-комн квартира, Сельская, д. 7, 31.5 м²",
-   "url": "https://izh.etagi.com/realty/offer/14872952/",
-   "price": 3900000
+   "id": "restate-18235482473",
+   "title": "1-комн квартира, Заречное шоссе, 33, д. 33, 28.40 м², 3/9 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-zarechnoe-shosse-33-18235482473/",
+   "price": 4000000
   },
   {
-   "id": "etagi-15089973",
-   "title": "2-комн квартира, Воткинское шоссе, д. 92а, 44.5 м²",
-   "url": "https://izh.etagi.com/realty/offer/15089973/",
-   "price": 3999999
+   "id": "restate-18235482473",
+   "title": "1-комн квартира, Заречное шоссе, 33, д. 33, 28.40 м², 3/9 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-zarechnoe-shosse-33-18235482473/",
+   "price": 4000000
   },
   {
-   "id": "etagi-15071105",
-   "title": "студия, Дарьинская, д. 6, 24.2 м²",
-   "url": "https://izh.etagi.com/realty/offer/15071105/",
-   "price": 3800000
+   "id": "restate-18235482473",
+   "title": "1-комн квартира, Заречное шоссе, 33, д. 33, 28.40 м², 3/9 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-zarechnoe-shosse-33-18235482473/",
+   "price": 4000000
   },
   {
-   "id": "etagi-15080825",
-   "title": "студия, Сельская, д. 7, 26.8 м²",
-   "url": "https://izh.etagi.com/realty/offer/15080825/",
-   "price": 4500000
-  },
-  {
-   "id": "etagi-15070488",
-   "title": "1-комн квартира, Ракетная, д. 7, 34.1 м²",
-   "url": "https://izh.etagi.com/realty/offer/15070488/",
-   "price": 2500000
+   "id": "restate-18235482473",
+   "title": "1-комн квартира, Заречное шоссе, 33, д. 33, 28.40 м², 3/9 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-zarechnoe-shosse-33-18235482473/",
+   "price": 4000000
   }
  ],
- "price_drops": [
-  {
-   "id": "etagi-15079917",
-   "title": "2-комн квартира, Автозаводская, д. 15, 50.2 м²",
-   "url": "https://izh.etagi.com/realty/offer/15079917/",
-   "was": 5000000,
-   "now": 4999999
-  }
- ]
+ "price_drops": []
 }
