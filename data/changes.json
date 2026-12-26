@@ -1,17 +1,95 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "new": [
   {
-   "id": "etagi-15150666",
-   "title": "1-комн квартира, Героя России Ильфата Закирова, д. 20, 32.7 м²",
-   "url": "https://izh.etagi.com/realty/offer/15150666/",
-   "price": 4990000
+   "id": "restate-18235571645",
+   "title": "1-комн квартира, улица Зои Космодемьянской, 14, д. 14, 34 м², 2/12 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-zoi-kosmodemyanskoy-14-18235571645/",
+   "price": 4900000
   },
   {
-   "id": "etagi-15124580",
-   "title": "1-комн квартира, Дзержинского, д. 14а, 33.1 м²",
-   "url": "https://izh.etagi.com/realty/offer/15124580/",
-   "price": 4370000
+   "id": "restate-18235568458",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 36 м², 10/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235568458/",
+   "price": 4800000
+  },
+  {
+   "id": "restate-18235564979",
+   "title": "1-комн квартира, Выборная улица, 21, д. 21, 31.20 м², 1/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-vybornaya-ulica-21-18235564979/",
+   "price": 3799000
+  },
+  {
+   "id": "restate-18235571645",
+   "title": "1-комн квартира, улица Зои Космодемьянской, 14, д. 14, 34 м², 2/12 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-zoi-kosmodemyanskoy-14-18235571645/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235564979",
+   "title": "1-комн квартира, Выборная улица, 21, д. 21, 31.20 м², 1/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-vybornaya-ulica-21-18235564979/",
+   "price": 3799000
+  },
+  {
+   "id": "restate-18235568458",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 36 м², 10/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235568458/",
+   "price": 4800000
+  },
+  {
+   "id": "restate-18235571645",
+   "title": "1-комн квартира, улица Зои Космодемьянской, 14, д. 14, 34 м², 2/12 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-zoi-kosmodemyanskoy-14-18235571645/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235564979",
+   "title": "1-комн квартира, Выборная улица, 21, д. 21, 31.20 м², 1/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-vybornaya-ulica-21-18235564979/",
+   "price": 3799000
+  },
+  {
+   "id": "restate-18235568458",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 36 м², 10/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235568458/",
+   "price": 4800000
+  },
+  {
+   "id": "restate-18235571645",
+   "title": "1-комн квартира, улица Зои Космодемьянской, 14, д. 14, 34 м², 2/12 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-zoi-kosmodemyanskoy-14-18235571645/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235564979",
+   "title": "1-комн квартира, Выборная улица, 21, д. 21, 31.20 м², 1/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-vybornaya-ulica-21-18235564979/",
+   "price": 3799000
+  },
+  {
+   "id": "restate-18235568458",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 36 м², 10/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235568458/",
+   "price": 4800000
+  },
+  {
+   "id": "restate-18235564979",
+   "title": "1-комн квартира, Выборная улица, 21, д. 21, 31.20 м², 1/5 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-vybornaya-ulica-21-18235564979/",
+   "price": 3799000
+  },
+  {
+   "id": "restate-18235571645",
+   "title": "1-комн квартира, улица Зои Космодемьянской, 14, д. 14, 34 м², 2/12 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-ulica-zoi-kosmodemyanskoy-14-18235571645/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235568458",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 36 м², 10/17 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235568458/",
+   "price": 4800000
   }
  ],
  "price_drops": []
