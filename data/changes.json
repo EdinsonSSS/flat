@@ -1,17 +1,41 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "new": [
   {
-   "id": "etagi-15171500",
-   "title": "1-комн квартира, Союзная, д. 39, 28 м²",
-   "url": "https://izh.etagi.com/realty/offer/15171500/",
-   "price": 4600000
+   "id": "restate-18235605972",
+   "title": "2-комн квартира, Песочная улица, 36, д. 36, 43.40 м², 6/9 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-dvuhkomnatnoy-kvartiri-pesochnaya-ulica-36-18235605972/",
+   "price": 4500000
   },
   {
-   "id": "etagi-15115427",
-   "title": "2-комн квартира, А Н Сабурова, д. 75, 43 м²",
-   "url": "https://izh.etagi.com/realty/offer/15115427/",
-   "price": 4299999
+   "id": "restate-18235603471",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 35 м², 7/18 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235603471/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235603471",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 35 м², 7/18 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235603471/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235603471",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 35 м², 7/18 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235603471/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235603471",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 35 м², 7/18 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235603471/",
+   "price": 4900000
+  },
+  {
+   "id": "restate-18235603471",
+   "title": "1-комн квартира, Постольская улица, 17А к1, д. 17А к1, 35 м², 7/18 эт.",
+   "url": "https://izhevsk.restate.ru/obj/prodazha-odnokomnatnoy-kvartiri-postolskaya-ulica-17a-k1-18235603471/",
+   "price": 4900000
   }
  ],
  "price_drops": []
